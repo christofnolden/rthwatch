@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T13:02:16.199Z",
+  "generatedAt": "2026-11-28T17:02:17.205Z",
   "sourceStations": [
     {
       "id": 1,
@@ -155,7 +155,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-23",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1"
     },
     {
@@ -506,7 +506,7 @@
       "base": "Kreiskrankenhaus Leonberg",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-27",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=39&show=1"
     },
     {
@@ -1557,7 +1557,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-23",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167e",
@@ -2016,7 +2016,7 @@
       "base": "Kreiskrankenhaus Leonberg",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-27",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=39&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0fe4",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-11-28T13:02:15.278Z",
-    "lastStationsCompleteSync": "2026-11-28T13:02:15.278Z",
-    "lastAircraftSync": "2026-11-28T13:02:16.192Z",
+    "lastStationsSync": "2026-11-28T17:02:16.270Z",
+    "lastStationsCompleteSync": "2026-11-28T17:02:16.270Z",
+    "lastAircraftSync": "2026-11-28T17:02:17.198Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
