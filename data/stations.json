@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T13:02:16.627Z",
+  "generatedAt": "2026-11-29T17:02:15.493Z",
   "sourceStations": [
     {
       "id": 1,
@@ -441,7 +441,7 @@
       "base": "KMG Klinikum Güstrow",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-19",
+      "sightingDate": "2026-11-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=34&show=1"
     },
     {
@@ -1156,7 +1156,7 @@
       "base": "Luftrettungszentrum",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-03",
+      "sightingDate": "2026-11-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=190&show=1"
     },
     {
@@ -1897,7 +1897,7 @@
       "base": "KMG Klinikum Güstrow",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-19",
+      "sightingDate": "2026-11-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=34&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1682",
@@ -2305,7 +2305,7 @@
       "base": "Luftrettungszentrum",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-03",
+      "sightingDate": "2026-11-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=190&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1210",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-11-29T13:02:15.659Z",
-    "lastStationsCompleteSync": "2026-11-29T13:02:15.659Z",
-    "lastAircraftSync": "2026-11-29T13:02:16.621Z",
+    "lastStationsSync": "2026-11-29T17:02:14.509Z",
+    "lastStationsCompleteSync": "2026-11-29T17:02:14.509Z",
+    "lastAircraftSync": "2026-11-29T17:02:15.486Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
