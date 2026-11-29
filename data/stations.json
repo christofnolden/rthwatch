@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T08:30:28.731Z",
+  "generatedAt": "2026-11-29T09:02:16.946Z",
   "sourceStations": [
     {
       "id": 1,
@@ -38,7 +38,7 @@
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-21",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1"
     },
     {
@@ -103,7 +103,7 @@
       "base": "St.-Marien-Hospital Lünen",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-26",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=8&show=1"
     },
     {
@@ -116,7 +116,7 @@
       "base": "Berufsgenossenschaftl. Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-27",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=9&show=1"
     },
     {
@@ -935,7 +935,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-25",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1"
     },
     {
@@ -1404,7 +1404,7 @@
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-21",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a35",
@@ -1489,7 +1489,7 @@
       "base": "St.-Marien-Hospital Lünen",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-26",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=8&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0f5d",
@@ -1506,7 +1506,7 @@
       "base": "Berufsgenossenschaftl. Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-27",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=9&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1685",
@@ -2781,7 +2781,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-25",
+      "sightingDate": "2026-11-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1211",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-11-28T17:02:16.270Z",
-    "lastStationsCompleteSync": "2026-11-28T17:02:16.270Z",
-    "lastAircraftSync": "2026-11-29T08:30:28.723Z",
+    "lastStationsSync": "2026-11-29T09:02:16.078Z",
+    "lastStationsCompleteSync": "2026-11-29T09:02:16.078Z",
+    "lastAircraftSync": "2026-11-29T09:02:16.939Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
