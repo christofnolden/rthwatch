@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T13:02:17.174Z",
+  "generatedAt": "2026-11-30T17:02:16.168Z",
   "sourceStations": [
     {
       "id": 1,
@@ -84,13 +84,13 @@
       "id": 7,
       "category": "RTH",
       "callsign": "Christoph 7",
-      "registration": "D-HZSC",
-      "regKey": "DHZSC",
+      "registration": "D-HVBR",
+      "regKey": "DHVBR",
       "location": "Kassel",
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-17",
+      "sightingDate": "2026-11-30",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1"
     },
     {
@@ -1234,6 +1234,7 @@
     "DHUTH": "3e0965",
     "DHVBJ": "3e0a37",
     "DHVBO": "3e0a3c",
+    "DHVBR": "3e0a3f",
     "DHWFH": "3e0d41",
     "DHXAB": "3e0f5d",
     "DHXAC": "3e0f5e",
@@ -1276,7 +1277,6 @@
     "DHYAW": "3e1216",
     "DHYAX": "3e1217",
     "DHZSB": "3e1679",
-    "DHZSC": "3e167a",
     "DHZSE": "3e167c",
     "DHZSG": "3e167e",
     "DHZSJ": "3e1681",
@@ -1466,18 +1466,18 @@
       "id": 7,
       "category": "RTH",
       "callsign": "Christoph 7",
-      "registration": "D-HZSC",
-      "regKey": "DHZSC",
+      "registration": "D-HVBR",
+      "regKey": "DHVBR",
       "location": "Kassel",
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-17",
+      "sightingDate": "2026-11-30",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e167a",
+      "icao": "3e0a3f",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e167a"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0a3f"
     },
     {
       "id": 8,
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-11-30T13:02:16.152Z",
-    "lastStationsCompleteSync": "2026-11-30T13:02:16.152Z",
-    "lastAircraftSync": "2026-11-30T13:02:17.167Z",
+    "lastStationsSync": "2026-11-30T17:02:14.892Z",
+    "lastStationsCompleteSync": "2026-11-30T17:02:14.892Z",
+    "lastAircraftSync": "2026-11-30T17:02:16.161Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
