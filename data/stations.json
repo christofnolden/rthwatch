@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T09:02:16.630Z",
+  "generatedAt": "2026-11-30T13:02:17.174Z",
   "sourceStations": [
     {
       "id": 1,
@@ -12,7 +12,7 @@
       "base": "Städtisches Krankenhaus Harlaching",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-14",
+      "sightingDate": "2026-11-30",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=1&show=1"
     },
     {
@@ -32,13 +32,13 @@
       "id": 3,
       "category": "RTH",
       "callsign": "Christoph 3",
-      "registration": "D-HVBH",
-      "regKey": "DHVBH",
+      "registration": "D-HVBJ",
+      "regKey": "DHVBJ",
       "location": "Köln",
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-28",
+      "sightingDate": "2026-11-30",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1"
     },
     {
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-29",
+      "sightingDate": "2026-11-30",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -1232,7 +1232,7 @@
     "DHSAN": "3e0235",
     "DHSHP": "3e02ed",
     "DHUTH": "3e0965",
-    "DHVBH": "3e0a35",
+    "DHVBJ": "3e0a37",
     "DHVBO": "3e0a3c",
     "DHWFH": "3e0d41",
     "DHXAB": "3e0f5d",
@@ -1370,7 +1370,7 @@
       "base": "Städtisches Krankenhaus Harlaching",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-14",
+      "sightingDate": "2026-11-30",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=1&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e120a",
@@ -1398,18 +1398,18 @@
       "id": 3,
       "category": "RTH",
       "callsign": "Christoph 3",
-      "registration": "D-HVBH",
-      "regKey": "DHVBH",
+      "registration": "D-HVBJ",
+      "regKey": "DHVBJ",
       "location": "Köln",
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-28",
+      "sightingDate": "2026-11-30",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0a35",
+      "icao": "3e0a37",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0a35"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0a37"
     },
     {
       "id": 4,
@@ -1574,7 +1574,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-29",
+      "sightingDate": "2026-11-30",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-11-30T09:02:15.800Z",
-    "lastStationsCompleteSync": "2026-11-30T09:02:15.800Z",
-    "lastAircraftSync": "2026-11-30T09:02:16.623Z",
+    "lastStationsSync": "2026-11-30T13:02:16.152Z",
+    "lastStationsCompleteSync": "2026-11-30T13:02:16.152Z",
+    "lastAircraftSync": "2026-11-30T13:02:17.167Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
