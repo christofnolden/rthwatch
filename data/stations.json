@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T10:32:16.208Z",
+  "generatedAt": "2026-12-01T13:02:16.706Z",
   "sourceStations": [
     {
       "id": 1,
@@ -1000,20 +1000,20 @@
       "base": "Flughafen Findel ( ELLX )",
       "operator": "Luxembourg Air Rescue",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-24",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=99&show=1"
     },
     {
       "id": 100,
       "category": "Ausland",
       "callsign": "Air Rescue 2",
-      "registration": "LX-HHO",
-      "regKey": "LXHHO",
+      "registration": "LX-HSL",
+      "regKey": "LXHSL",
       "location": "LU Ettelbrück",
       "base": "LAR-Einsatzbasis Ettelbrück",
       "operator": "Luxembourg Air Rescue",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-24",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=100&show=1"
     },
     {
@@ -1026,7 +1026,7 @@
       "base": "Flughafen Findel ( ELLX )",
       "operator": "Luxembourg Air Rescue",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-29",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=101&show=1"
     },
     {
@@ -1285,8 +1285,8 @@
     "DHZSN": "3e1685",
     "DHZSO": "3e1686",
     "DHZSQ": "3e1688",
-    "LXHHO": "4d028c",
     "LXHLP": "4d021b",
+    "LXHSL": "4d0286",
     "PHHLP": "486a30",
     "PHTTR": "4857b3",
     "PHUMC": "48605c"
@@ -1302,7 +1302,7 @@
       "base": "Flughafen Findel ( ELLX )",
       "operator": "Luxembourg Air Rescue",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-24",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=99&show=1",
       "assignmentSource": "rth.info",
       "icao": "4d021b",
@@ -1313,18 +1313,18 @@
       "id": 100,
       "category": "Ausland",
       "callsign": "Air Rescue 2",
-      "registration": "LX-HHO",
-      "regKey": "LXHHO",
+      "registration": "LX-HSL",
+      "regKey": "LXHSL",
       "location": "LU Ettelbrück",
       "base": "LAR-Einsatzbasis Ettelbrück",
       "operator": "Luxembourg Air Rescue",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-24",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=100&show=1",
       "assignmentSource": "rth.info",
-      "icao": "4d028c",
+      "icao": "4d0286",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=4d028c"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=4d0286"
     },
     {
       "id": 101,
@@ -1336,7 +1336,7 @@
       "base": "Flughafen Findel ( ELLX )",
       "operator": "Luxembourg Air Rescue",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-29",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=101&show=1",
       "assignmentSource": "rth.info",
       "icao": null,
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-01T10:32:15.243Z",
-    "lastStationsCompleteSync": "2026-12-01T10:32:15.243Z",
-    "lastAircraftSync": "2026-12-01T10:32:16.206Z",
+    "lastStationsSync": "2026-12-01T13:02:15.388Z",
+    "lastStationsCompleteSync": "2026-12-01T13:02:15.388Z",
+    "lastAircraftSync": "2026-12-01T13:02:16.699Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
@@ -2869,16 +2869,16 @@
       "errors": 0,
       "failedIds": []
     },
-    "timezone": "Europe/Berlin",
-    "total": 92,
-    "mapped": 91,
-    "noRegistration": 0,
     "reconcile": {
       "stations": {
         "slot": "2026-12-01T09:00:00.000Z",
         "attempts": 1,
         "lastAttempt": "2026-12-01T10:32:16.210Z"
       }
-    }
+    },
+    "timezone": "Europe/Berlin",
+    "total": 92,
+    "mapped": 91,
+    "noRegistration": 0
   }
 }
