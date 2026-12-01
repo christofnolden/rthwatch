@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T13:02:16.706Z",
+  "generatedAt": "2026-12-01T17:02:17.174Z",
   "sourceStations": [
     {
       "id": 1,
@@ -799,13 +799,13 @@
       "id": 62,
       "category": "Dual-Use",
       "callsign": "Christoph Gießen",
-      "registration": "D-HFSG",
-      "regKey": "DHFSG",
+      "registration": "D-HJLA",
+      "regKey": "DHJLA",
       "location": "Gießen",
       "base": "Luftrettungszentrum Gießen, Lahnstraße",
       "operator": "Johanniter Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2) im Wechsel mit / alternativ auch: Airbus Helicopters EC 155",
-      "sightingDate": "2026-11-29",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=62&show=1"
     },
     {
@@ -935,7 +935,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-28",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1"
     },
     {
@@ -1209,11 +1209,11 @@
     "DHDSZ": "3ddc79",
     "DHFLG": "3de0f8",
     "DHFOG": "3de146",
-    "DHFSG": "3de1ae",
     "DHGYN": "3de4f5",
     "DHHBG": "3de53c",
     "DHHTS": "3de71c",
     "DHILF": "3de8e3",
+    "DHJLA": "3deb82",
     "DHJLB": "3deb83",
     "DHKGD": "3deda7",
     "DHLDM": "3df006",
@@ -2503,18 +2503,18 @@
       "id": 62,
       "category": "Dual-Use",
       "callsign": "Christoph Gießen",
-      "registration": "D-HFSG",
-      "regKey": "DHFSG",
+      "registration": "D-HJLA",
+      "regKey": "DHJLA",
       "location": "Gießen",
       "base": "Luftrettungszentrum Gießen, Lahnstraße",
       "operator": "Johanniter Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2) im Wechsel mit / alternativ auch: Airbus Helicopters EC 155",
-      "sightingDate": "2026-11-29",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=62&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3de1ae",
+      "icao": "3deb82",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3de1ae"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3deb82"
     },
     {
       "id": 60,
@@ -2781,7 +2781,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-28",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1211",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-01T13:02:15.388Z",
-    "lastStationsCompleteSync": "2026-12-01T13:02:15.388Z",
-    "lastAircraftSync": "2026-12-01T13:02:16.699Z",
+    "lastStationsSync": "2026-12-01T17:02:15.703Z",
+    "lastStationsCompleteSync": "2026-12-01T17:02:15.703Z",
+    "lastAircraftSync": "2026-12-01T17:02:17.167Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
