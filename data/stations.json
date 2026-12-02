@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T08:30:17.931Z",
+  "generatedAt": "2026-12-02T09:02:15.810Z",
   "sourceStations": [
     {
       "id": 1,
@@ -415,7 +415,7 @@
       "base": "Klinikum Ingolstadt",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-07-03",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=32&show=1"
     },
     {
@@ -883,7 +883,7 @@
       "base": "Universitätsklinikum",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-29",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=68&show=1"
     },
     {
@@ -1863,7 +1863,7 @@
       "base": "Klinikum Ingolstadt",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-07-03",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=32&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0f93",
@@ -2679,7 +2679,7 @@
       "base": "Universitätsklinikum",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-29",
+      "sightingDate": "2026-12-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=68&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0fe5",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-01T17:02:15.703Z",
-    "lastStationsCompleteSync": "2026-12-01T17:02:15.703Z",
-    "lastAircraftSync": "2026-12-02T08:30:17.923Z",
+    "lastStationsSync": "2026-12-02T09:02:14.958Z",
+    "lastStationsCompleteSync": "2026-12-02T09:02:14.958Z",
+    "lastAircraftSync": "2026-12-02T09:02:15.803Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
