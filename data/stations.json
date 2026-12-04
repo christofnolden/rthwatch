@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T08:30:53.045Z",
+  "generatedAt": "2026-12-04T09:02:51.779Z",
   "sourceStations": [
     {
       "id": 1,
@@ -25,7 +25,7 @@
       "base": "Berufsgenossenschaftliche Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-25",
+      "sightingDate": "2026-12-03",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=2&show=1"
     },
     {
@@ -38,7 +38,7 @@
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-30",
+      "sightingDate": "2026-12-03",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1"
     },
     {
@@ -84,13 +84,13 @@
       "id": 7,
       "category": "RTH",
       "callsign": "Christoph 7",
-      "registration": "D-HVBR",
-      "regKey": "DHVBR",
+      "registration": "D-HZSC",
+      "regKey": "DHZSC",
       "location": "Kassel",
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-30",
+      "sightingDate": "2026-12-03",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1"
     },
     {
@@ -376,7 +376,7 @@
       "base": "Bundeswehrkrankenhaus Hamburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-25",
+      "sightingDate": "2026-12-03",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=29&show=1"
     },
     {
@@ -935,7 +935,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-01",
+      "sightingDate": "2026-12-03",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1"
     },
     {
@@ -1232,7 +1232,6 @@
     "DHUTH": "3e0965",
     "DHVBJ": "3e0a37",
     "DHVBO": "3e0a3c",
-    "DHVBR": "3e0a3f",
     "DHWFH": "3e0d41",
     "DHXAB": "3e0f5d",
     "DHXAC": "3e0f5e",
@@ -1277,6 +1276,7 @@
     "DHYAW": "3e1216",
     "DHYAX": "3e1217",
     "DHZSB": "3e1679",
+    "DHZSC": "3e167a",
     "DHZSE": "3e167c",
     "DHZSG": "3e167e",
     "DHZSJ": "3e1681",
@@ -1387,7 +1387,7 @@
       "base": "Berufsgenossenschaftliche Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-25",
+      "sightingDate": "2026-12-03",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=2&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1684",
@@ -1404,7 +1404,7 @@
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-30",
+      "sightingDate": "2026-12-03",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a37",
@@ -1466,18 +1466,18 @@
       "id": 7,
       "category": "RTH",
       "callsign": "Christoph 7",
-      "registration": "D-HVBR",
-      "regKey": "DHVBR",
+      "registration": "D-HZSC",
+      "regKey": "DHZSC",
       "location": "Kassel",
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-30",
+      "sightingDate": "2026-12-03",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0a3f",
+      "icao": "3e167a",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0a3f"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e167a"
     },
     {
       "id": 8,
@@ -1812,7 +1812,7 @@
       "base": "Bundeswehrkrankenhaus Hamburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-25",
+      "sightingDate": "2026-12-03",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=29&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1679",
@@ -2781,7 +2781,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-01",
+      "sightingDate": "2026-12-03",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1211",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-03T17:02:50.903Z",
-    "lastStationsCompleteSync": "2026-12-03T17:02:50.903Z",
-    "lastAircraftSync": "2026-12-04T08:30:53.034Z",
+    "lastStationsSync": "2026-12-04T09:02:50.917Z",
+    "lastStationsCompleteSync": "2026-12-04T09:02:50.917Z",
+    "lastAircraftSync": "2026-12-04T09:02:51.772Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
