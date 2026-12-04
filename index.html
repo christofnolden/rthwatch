@@ -29,7 +29,7 @@
     <a class="sidebar-nav" href="https://globe.airplanes.live/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 20h20M4 16l5-5 4 3 7-8M15 6h5v5"/></svg> Airplanes.live <span class="nav-arrow">↗</span></a>
     <div class="side-bottom">
       <div class="side-status"><span class="side-status-dot"></span><span><strong>STATISCH BEREITGESTELLT</strong><small>Favoriten nur in diesem Browser</small></span></div>
-      <div class="side-version">RTH Watch v2.2.1</div>
+      <div class="side-version">RTH Watch v2.3.0</div>
     </div>
   </aside>
   <div class="main-shell">
@@ -51,7 +51,15 @@
         <div id="favorites-bulk" class="favorites-bulk" aria-label="Alle Favoriten gemeinsam tracken"></div>
         <div id="favorites-grid" class="favorites-grid"><div class="empty-favorites"><div class="empty-favorites-star">☆</div><strong>Noch keine Favoriten</strong><span>Markiere eine Station mit ★, um sie hier dauerhaft in diesem Browser zu speichern.</span></div></div>
       </section>
-      <section class="directory" aria-labelledby="directory-title"><div class="section-head dir-head"><div><div class="section-kicker">ALLE VERFÜGBAREN STATIONEN</div><h2 id="directory-title">Stationsverzeichnis <span class="section-count" id="section-count">—</span></h2></div><button id="refresh-btn" type="button" class="ghost-button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 7v5h-5M4 17v-5h5M5.2 9a8 8 0 0 1 13.6-2l1.2 1.3M4 16l1.2 1.3A8 8 0 0 0 18.8 15"/></svg> Ansicht aktualisieren</button></div>
+      <section class="directory" aria-labelledby="directory-title">
+        <div class="section-head dir-head">
+          <div class="dir-heading"><div class="section-kicker">ALLE VERFÜGBAREN STATIONEN</div><h2 id="directory-title">Stationsverzeichnis <span class="section-count" id="section-count">—</span></h2></div>
+          <div id="directory-bulk" class="directory-bulk" role="group" aria-label="Alle Stationen gemeinsam tracken">
+            <button type="button" class="bulk-action" disabled>Alle RTH bei ADS-B Exchange</button>
+            <button type="button" class="bulk-action" disabled>Alle RTH bei Airplanes.live</button>
+          </div>
+          <button id="refresh-btn" type="button" class="ghost-button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 7v5h-5M4 17v-5h5M5.2 9a8 8 0 0 1 13.6-2l1.2 1.3M4 16l1.2 1.3A8 8 0 0 0 18.8 15"/></svg> Ansicht aktualisieren</button>
+        </div>
         <div class="filterbar"><label class="searchbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.6" cy="10.6" r="6.6"/><path d="m16 16 5 5"/></svg><input id="search" type="search" autocomplete="off" placeholder="Rufname, Kennzeichen, Stadt ..." aria-label="Stationen durchsuchen"/><kbd>Ctrl K</kbd></label><label class="selectbox"><span>KATEGORIE</span><select id="category" aria-label="Kategorie"><option value="">Alle Kategorien</option></select></label><label class="selectbox"><span>BETREIBER</span><select id="operator" aria-label="Betreiber"><option value="">Alle Betreiber</option></select></label></div>
         <div class="table-wrap"><table><thead><tr><th class="fav-col" aria-label="Favorit"></th><th>RUFNAME</th><th>MASCHINE</th><th>ORT</th><th>TRACKING</th><th>RTH.INFO</th><th>SICHTUNG</th><th>BETREIBER</th><th>TYP</th></tr></thead><tbody id="table-body"><tr><td class="loading-cell" colspan="9">Stationsdaten werden geladen …</td></tr></tbody></table></div>
         <div class="table-footer"><span id="table-count">—</span><span><span class="table-green"></span> ICAO-Link verfügbar &nbsp; <span class="table-muted">●</span> Kein Mapping</span></div>
