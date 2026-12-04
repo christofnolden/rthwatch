@@ -1,6 +1,6 @@
 # RTH Watch 🚁
 
-**Version 2.2.1 · Statisches Dashboard**
+**Version 2.3.0 · Statisches Dashboard**
 
 RTH Watch ist ein unabhängiges, responsives Dashboard für Rettungs- und Intensivtransporthubschrauber. Es zeigt zuletzt bei [rth.info](https://www.rth.info/stationen.db/stationen.php) gemeldete Stationsdaten und verknüpft bekannte ICAO-Codes mit ADS-B Exchange und Airplanes.live. Die Angaben sind keine verlässliche Echtzeit-Zuordnung von Luftfahrzeugen zu Stationen und kein Live-Flugstatus.
 
@@ -9,6 +9,7 @@ RTH Watch ist ein unabhängiges, responsives Dashboard für Rettungs- und Intens
 - Stationsverzeichnis mit Rufname, Kennzeichen, Ort, Betreiber, Typ, Sichtungsdatum und Quellenlink.
 - Suche und Filter nach Kategorie und Betreiber.
 - Einzeltracking und gemeinsames Tracking aller Browserfavoriten mit gültiger ICAO-Adresse.
+- Globales Sammeltracking aller Luftrettungsstationen im geladenen Verzeichnis. Die beiden Links im Verzeichniskopf öffnen ADS-B Exchange oder Airplanes.live in einem neuen Tab und berücksichtigen alle eindeutigen gültigen ICAO-Adressen unabhängig von Suche, Filtern und Favoriten.
 - Favoriten pro Browser unter dem unveränderten Schlüssel `rth-watch:favorites:v2`.
 - Versionierte Stations- und ICAO-Overrides sowie Prüfung externer Links.
 - Responsives Dashboard ohne dauerhaften Webserver oder Datenbank.

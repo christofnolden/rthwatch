@@ -7,14 +7,17 @@ export function validIcao(value) {
   return typeof value === 'string' && /^[0-9a-f]{6}$/i.test(value) ? value.toLowerCase() : null;
 }
 
-export function favoriteIcaos(stations, favorites) {
+export function stationIcaos(stations) {
   const seen = new Set();
   for (const station of stations) {
-    if (!favorites.has(station.id)) continue;
     const icao = validIcao(station.icao);
     if (icao) seen.add(icao);
   }
   return [...seen];
+}
+
+export function favoriteIcaos(stations, favorites) {
+  return stationIcaos(stations.filter(station => favorites.has(station.id)));
 }
 
 export function trackingUrl(provider, icaos) {

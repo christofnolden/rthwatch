@@ -1,5 +1,10 @@
 # RTH Watch – Änderungsprotokoll
 
+## 2.3.0 – 04.12.2026
+
+- Das Stationsverzeichnis bietet globales Sammeltracking bei ADS-B Exchange und Airplanes.live für alle geladenen Kategorien. Suche, Filter und Browserfavoriten beeinflussen die Auswahl nicht.
+- Beide Sammellinks übernehmen neue ICAO-Zuordnungen beim nächsten Laden der Stationsdaten. Ohne gültige Zuordnungen bleiben die Schaltflächen deaktiviert.
+
 ## 2.2.1 – 25.11.2026
 
 - Zeitgesteuerte Forgejo-Läufe verwenden getrennte Workflows mit festen Modi für ICAO, Stationen und Nachholprüfung. Fehlende Cron-Angaben im Ereignis unterbrechen die Moduswahl nicht mehr.

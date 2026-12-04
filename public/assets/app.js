@@ -1,7 +1,8 @@
-import { favoriteIcaos, safeTrackingUrl, trackingUrl } from './tracking.js';
+import { favoriteIcaos, safeTrackingUrl, stationIcaos, trackingUrl } from './tracking.js';
 
 const FAVORITES_KEY = 'rth-watch:favorites:v2';
 const LEGACY_FAVORITES_KEY = 'rotorwatch:favorites:v1';
+const BULK_PROVIDERS = [['adsb', 'ADS-B Exchange'], ['airplanes', 'Airplanes.live']];
 const $ = id => document.getElementById(id);
 const collator = new Intl.Collator('de', { numeric: true, sensitivity: 'base' });
 let stations = [];
@@ -46,6 +47,26 @@ function external(label, href, className) {
   link.rel = 'noopener noreferrer';
   link.addEventListener('click', e => e.stopPropagation());
   return link;
+}
+function bulkTrackingAction(provider, icaos, label, emptyMessage, linkLabel = label) {
+  const url = safeUrl(trackingUrl(provider, icaos), 'tracking');
+  if (url) return external(linkLabel, url, 'bulk-action');
+  const button = el('button', 'bulk-action', label);
+  button.type = 'button';
+  button.disabled = true;
+  button.title = emptyMessage;
+  return button;
+}
+function renderDirectoryTracking() {
+  const icaos = stationIcaos(stations);
+  const actions = BULK_PROVIDERS.map(([provider, label]) => {
+    const action = bulkTrackingAction(provider, icaos, `Alle RTH bei ${label}`, 'Keine Stationen mit gültiger ICAO-Adresse');
+    if (icaos.length) {
+      action.title = icaos.length === 1 ? '1 Luftfahrzeug mit gültiger ICAO-Adresse' : `${icaos.length} Luftfahrzeuge mit gültiger ICAO-Adresse`;
+    }
+    return action;
+  });
+  $('directory-bulk').replaceChildren(...actions);
 }
 function formatDate(iso) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '')) return '—';
@@ -124,19 +145,10 @@ function renderFavorites() {
   const grid = $('favorites-grid');
   grid.replaceChildren();
   const allIcaos = favoriteIcaos(sortStations(stations), favorites);
-  const bulk = $('favorites-bulk');
-  bulk.replaceChildren();
-  for (const [provider, label] of [['adsb', 'ADS-B Exchange'], ['airplanes', 'Airplanes.live']]) {
-    const url = safeUrl(trackingUrl(provider, allIcaos), 'tracking');
-    if (url) bulk.append(external(`Alle bei ${label} (${allIcaos.length}) ↗`, url, 'bulk-action'));
-    else {
-      const button = el('button', 'bulk-action', `Alle bei ${label}`);
-      button.type = 'button';
-      button.disabled = true;
-      button.title = 'Keine Favoriten mit gültiger ICAO-Adresse';
-      bulk.append(button);
-    }
-  }
+  $('favorites-bulk').replaceChildren(...BULK_PROVIDERS.map(([provider, label]) =>
+    bulkTrackingAction(provider, allIcaos, `Alle bei ${label}`, 'Keine Favoriten mit gültiger ICAO-Adresse',
+      `Alle bei ${label} (${allIcaos.length}) ↗`)
+  ));
   const visible = matchFilters(sortStations(stations.filter(s => favorites.has(s.id))));
   if (!visible.length) {
     const box = el('div', 'empty-favorites');
@@ -224,7 +236,7 @@ function renderTable() {
   }
   body.append(fragment);
 }
-function render() { renderMetrics(); renderFavorites(); renderTable(); }
+function render() { renderMetrics(); renderFavorites(); renderDirectoryTracking(); renderTable(); }
 async function loadStations() {
   const button = $('refresh-btn');
   button.disabled = true;

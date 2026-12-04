@@ -1,4 +1,4 @@
-# RTH Watch v2.2.1 – Technische Dokumentation
+# RTH Watch v2.3.0 – Technische Dokumentation
 
 **Plattform:** Forgejo Actions für CI/CD; GitHub Pages für statisches Hosting.
 **Runtime:** Node.js 24 im kurzlebigen Workflow-Container; kein dauerhafter Anwendungsserver.
@@ -16,6 +16,12 @@ main (Quellcode, Konfiguration, Tests)
 Der Generator erstellt `dist/index.html`, `dist/assets/`, `dist/data/stations.json`, `dist/.nojekyll` und `dist/CNAME` sowie weitere zulässige statische Dateien aus `public/`. Der `CNAME`-Inhalt lautet `rthwatch.nolden.cloud`. Assets und JSON werden relativ geladen. Browserfavoriten bleiben im `localStorage` des jeweiligen Browsers und verwenden weiterhin `rth-watch:favorites:v2` mit Lese-Fallback auf `rotorwatch:favorites:v1`.
 
 Das JSON-Schema bleibt bei Version 2. Es trennt `sourceStations` von der nach Overrides berechneten Anzeige `stations` und enthält nur aktuell benötigte `registrations`, nicht die vollständige ICAO-Datenbank. `status.lastStationsSync` zeigt den letzten wenigstens teilweise erfolgreichen Abruf; `status.lastStationsCompleteSync` kennzeichnet nur einen vollständigen Stationsimport. `status.lastAircraftSync` wird nur nach erfolgreichem ICAO-Abruf gesetzt. `status.lastResult` hält Anzahl und IDs fehlgeschlagener Stationsdetails. `status.reconcile` enthält pro Quelle Termin, Versuchszahl und letzten Nachholversuch. Diese beiden neuen Statusfelder sind rückwärtskompatibel.
+
+## Globales Sammeltracking
+
+Das Dashboard verwendet das vollständige Array `stations` aus `data/stations.json` für die Sammellinks im Verzeichniskopf. `stationIcaos()` prüft sechsstellige Hexcodes mit `validIcao()`, normalisiert sie auf Kleinschreibung und übernimmt jede Adresse in der Reihenfolge ihres ersten Auftretens. Suche, Kategorie, Betreiber und Browserfavoriten wirken sich nur auf die jeweiligen Ansichten aus.
+
+Nach jedem erfolgreichen initialen, manuellen oder automatischen Laden berechnet der Render-Zyklus die Sammellinks neu. Solange keine gültigen ICAO-Adressen vorliegen, sind beide Schaltflächen deaktiviert. Die vorhandene URL-Prüfung validiert die HTTPS-Zieladressen mit der kommaseparierten ICAO-Liste im Parameter `icao`. Die Tracking-Anbieter werden beim Öffnen der Links in einem neuen Tab aufgerufen.
 
 ## Datenquellen und Verarbeitung
 
