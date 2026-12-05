@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T13:02:51.408Z",
+  "generatedAt": "2026-12-05T17:02:52.146Z",
   "sourceStations": [
     {
       "id": 1,
@@ -123,13 +123,13 @@
       "id": 10,
       "category": "RTH",
       "callsign": "Christoph 10",
-      "registration": "D-HUTH",
-      "regKey": "DHUTH",
+      "registration": "D-HXCE",
+      "regKey": "DHXCE",
       "location": "Wittlich",
       "base": "St. Elisabeth Krankenhaus",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H135 im Wechsel mit / alternativ auch: Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-21",
+      "sightingDate": "2026-12-05",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=10&show=1"
     },
     {
@@ -1229,7 +1229,6 @@
     "DHRTJ": "3e017b",
     "DHSAN": "3e0235",
     "DHSHP": "3e02ed",
-    "DHUTH": "3e0965",
     "DHVBJ": "3e0a37",
     "DHVBO": "3e0a3c",
     "DHWFH": "3e0d41",
@@ -1240,6 +1239,7 @@
     "DHXCA": "3e0f90",
     "DHXCB": "3e0f91",
     "DHXCD": "3e0f93",
+    "DHXCE": "3e0f94",
     "DHXCF": "3e0f95",
     "DHXCG": "3e0f96",
     "DHXCI": "3e0f98",
@@ -1517,18 +1517,18 @@
       "id": 10,
       "category": "RTH",
       "callsign": "Christoph 10",
-      "registration": "D-HUTH",
-      "regKey": "DHUTH",
+      "registration": "D-HXCE",
+      "regKey": "DHXCE",
       "location": "Wittlich",
       "base": "St. Elisabeth Krankenhaus",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H135 im Wechsel mit / alternativ auch: Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-21",
+      "sightingDate": "2026-12-05",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=10&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0965",
+      "icao": "3e0f94",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0965"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0f94"
     },
     {
       "id": 11,
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-05T13:02:50.519Z",
-    "lastStationsCompleteSync": "2026-12-05T13:02:50.519Z",
-    "lastAircraftSync": "2026-12-05T13:02:51.401Z",
+    "lastStationsSync": "2026-12-05T17:02:51.114Z",
+    "lastStationsCompleteSync": "2026-12-05T17:02:51.114Z",
+    "lastAircraftSync": "2026-12-05T17:02:52.140Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
