@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T09:02:52.784Z",
+  "generatedAt": "2026-12-06T13:02:52.104Z",
   "sourceStations": [
     {
       "id": 1,
@@ -194,7 +194,7 @@
       "base": "Klinikum St. Elisabeth Straubing",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-08-23",
+      "sightingDate": "2026-12-06",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=15&show=1"
     },
     {
@@ -1608,7 +1608,7 @@
       "base": "Klinikum St. Elisabeth Straubing",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-08-23",
+      "sightingDate": "2026-12-06",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=15&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0f98",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-06T09:02:51.777Z",
-    "lastStationsCompleteSync": "2026-12-06T09:02:51.777Z",
-    "lastAircraftSync": "2026-12-06T09:02:52.777Z",
+    "lastStationsSync": "2026-12-06T13:02:51.225Z",
+    "lastStationsCompleteSync": "2026-12-06T13:02:51.225Z",
+    "lastAircraftSync": "2026-12-06T13:02:52.097Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
