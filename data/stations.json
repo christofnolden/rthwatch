@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T09:02:50.936Z",
+  "generatedAt": "2026-12-08T13:02:51.305Z",
   "sourceStations": [
     {
       "id": 1,
@@ -305,13 +305,13 @@
       "id": 24,
       "category": "RTH",
       "callsign": "Christoph Europa 2",
-      "registration": "D-HXCK",
-      "regKey": "DHXCK",
+      "registration": "D-HXAE",
+      "regKey": "DHXAE",
       "location": "Rheine",
       "base": "Luftrettungszentrum Rheine",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-07",
+      "sightingDate": "2026-12-08",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=24&show=1"
     },
     {
@@ -1235,6 +1235,7 @@
     "DHXAB": "3e0f5d",
     "DHXAC": "3e0f5e",
     "DHXAD": "3e0f5f",
+    "DHXAE": "3e0f60",
     "DHXCA": "3e0f90",
     "DHXCB": "3e0f91",
     "DHXCD": "3e0f93",
@@ -1243,7 +1244,6 @@
     "DHXCG": "3e0f96",
     "DHXCI": "3e0f98",
     "DHXCJ": "3e0f99",
-    "DHXCK": "3e0f9a",
     "DHXFB": "3e0fdf",
     "DHXFC": "3e0fe0",
     "DHXFE": "3e0fe2",
@@ -2469,18 +2469,18 @@
       "id": 24,
       "category": "RTH",
       "callsign": "Christoph Europa 2",
-      "registration": "D-HXCK",
-      "regKey": "DHXCK",
+      "registration": "D-HXAE",
+      "regKey": "DHXAE",
       "location": "Rheine",
       "base": "Luftrettungszentrum Rheine",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-07",
+      "sightingDate": "2026-12-08",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=24&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0f9a",
+      "icao": "3e0f60",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0f9a"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0f60"
     },
     {
       "id": 49,
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-08T09:02:49.993Z",
-    "lastStationsCompleteSync": "2026-12-08T09:02:49.993Z",
-    "lastAircraftSync": "2026-12-08T09:02:50.929Z",
+    "lastStationsSync": "2026-12-08T13:02:50.403Z",
+    "lastStationsCompleteSync": "2026-12-08T13:02:50.403Z",
+    "lastAircraftSync": "2026-12-08T13:02:51.298Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
