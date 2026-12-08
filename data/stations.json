@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T08:30:53.179Z",
+  "generatedAt": "2026-12-08T09:02:50.936Z",
   "sourceStations": [
     {
       "id": 1,
@@ -90,7 +90,7 @@
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-03",
+      "sightingDate": "2026-12-08",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1"
     },
     {
@@ -155,7 +155,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-02",
+      "sightingDate": "2026-12-08",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1"
     },
     {
@@ -1472,7 +1472,7 @@
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-03",
+      "sightingDate": "2026-12-08",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167a",
@@ -1557,7 +1557,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-02",
+      "sightingDate": "2026-12-08",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167e",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-07T17:02:51.349Z",
-    "lastStationsCompleteSync": "2026-12-07T17:02:51.349Z",
-    "lastAircraftSync": "2026-12-08T08:30:53.172Z",
+    "lastStationsSync": "2026-12-08T09:02:49.993Z",
+    "lastStationsCompleteSync": "2026-12-08T09:02:49.993Z",
+    "lastAircraftSync": "2026-12-08T09:02:50.929Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
