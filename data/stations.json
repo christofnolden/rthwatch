@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T08:31:05.016Z",
+  "generatedAt": "2026-12-10T09:02:51.801Z",
   "sourceStations": [
     {
       "id": 1,
@@ -812,13 +812,13 @@
       "id": 63,
       "category": "RTH",
       "callsign": "Christoph 63",
-      "registration": "D-HYAE",
-      "regKey": "DHYAE",
+      "registration": "D-HSAN",
+      "regKey": "DHSAN",
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-10",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=63&show=1"
     },
     {
@@ -1227,6 +1227,7 @@
     "DHRTG": "3e0178",
     "DHRTH": "3e0179",
     "DHRTJ": "3e017b",
+    "DHSAN": "3e0235",
     "DHSHP": "3e02ed",
     "DHVBJ": "3e0a37",
     "DHVBO": "3e0a3c",
@@ -2247,18 +2248,18 @@
       "id": 63,
       "category": "RTH",
       "callsign": "Christoph 63",
-      "registration": "D-HYAE",
-      "regKey": "DHYAE",
+      "registration": "D-HSAN",
+      "regKey": "DHSAN",
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-10",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=63&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e1204",
+      "icao": "3e0235",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1204"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0235"
     },
     {
       "id": 161,
@@ -2857,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-09T17:02:51.881Z",
-    "lastStationsCompleteSync": "2026-12-09T17:02:51.881Z",
-    "lastAircraftSync": "2026-12-10T08:31:05.009Z",
+    "lastStationsSync": "2026-12-10T09:02:50.870Z",
+    "lastStationsCompleteSync": "2026-12-10T09:02:50.870Z",
+    "lastAircraftSync": "2026-12-10T09:02:51.794Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
