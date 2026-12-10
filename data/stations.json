@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T13:02:52.709Z",
+  "generatedAt": "2026-12-10T17:02:51.362Z",
   "sourceStations": [
     {
       "id": 1,
@@ -838,13 +838,13 @@
       "id": 65,
       "category": "Dual-Use",
       "callsign": "Christoph Murnau",
-      "registration": "D-HYAU",
-      "regKey": "DHYAU",
+      "registration": "D-HYAH",
+      "regKey": "DHYAH",
       "location": "Murnau am Staffelsee",
       "base": "Berufsgenossenschaftl. Unfallklinik",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-09-27",
+      "sightingDate": "2026-12-10",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=65&show=1"
     },
     {
@@ -1265,13 +1265,13 @@
     "DHXFX": "3e0ff5",
     "DHYAE": "3e1204",
     "DHYAG": "3e1206",
+    "DHYAH": "3e1207",
     "DHYAK": "3e120a",
     "DHYAL": "3e120b",
     "DHYAQ": "3e1210",
     "DHYAR": "3e1211",
     "DHYAS": "3e1212",
     "DHYAT": "3e1213",
-    "DHYAU": "3e1214",
     "DHYAV": "3e1215",
     "DHYAW": "3e1216",
     "DHYAX": "3e1217",
@@ -2605,18 +2605,18 @@
       "id": 65,
       "category": "Dual-Use",
       "callsign": "Christoph Murnau",
-      "registration": "D-HYAU",
-      "regKey": "DHYAU",
+      "registration": "D-HYAH",
+      "regKey": "DHYAH",
       "location": "Murnau am Staffelsee",
       "base": "Berufsgenossenschaftl. Unfallklinik",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-09-27",
+      "sightingDate": "2026-12-10",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=65&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e1214",
+      "icao": "3e1207",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1214"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1207"
     },
     {
       "id": 66,
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-10T13:02:51.693Z",
-    "lastStationsCompleteSync": "2026-12-10T13:02:51.693Z",
-    "lastAircraftSync": "2026-12-10T13:02:52.702Z",
+    "lastStationsSync": "2026-12-10T17:02:50.387Z",
+    "lastStationsCompleteSync": "2026-12-10T17:02:50.387Z",
+    "lastAircraftSync": "2026-12-10T17:02:51.355Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
