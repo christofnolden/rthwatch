@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T09:02:52.687Z",
+  "generatedAt": "2026-12-11T13:02:52.507Z",
   "sourceStations": [
     {
       "id": 1,
@@ -32,13 +32,13 @@
       "id": 3,
       "category": "RTH",
       "callsign": "Christoph 3",
-      "registration": "D-HVBJ",
-      "regKey": "DHVBJ",
+      "registration": "D-HZSF",
+      "regKey": "DHZSF",
       "location": "Köln",
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-03",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1"
     },
     {
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-05",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -1229,7 +1229,6 @@
     "DHRTJ": "3e017b",
     "DHSAN": "3e0235",
     "DHSHP": "3e02ed",
-    "DHVBJ": "3e0a37",
     "DHVBO": "3e0a3c",
     "DHWFH": "3e0d41",
     "DHXAB": "3e0f5d",
@@ -1278,6 +1277,7 @@
     "DHZSB": "3e1679",
     "DHZSC": "3e167a",
     "DHZSE": "3e167c",
+    "DHZSF": "3e167d",
     "DHZSG": "3e167e",
     "DHZSJ": "3e1681",
     "DHZSK": "3e1682",
@@ -1398,18 +1398,18 @@
       "id": 3,
       "category": "RTH",
       "callsign": "Christoph 3",
-      "registration": "D-HVBJ",
-      "regKey": "DHVBJ",
+      "registration": "D-HZSF",
+      "regKey": "DHZSF",
       "location": "Köln",
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-03",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0a37",
+      "icao": "3e167d",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0a37"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e167d"
     },
     {
       "id": 4,
@@ -1574,7 +1574,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-05",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-11T09:02:51.627Z",
-    "lastStationsCompleteSync": "2026-12-11T09:02:51.627Z",
-    "lastAircraftSync": "2026-12-11T09:02:52.680Z",
+    "lastStationsSync": "2026-12-11T13:02:51.583Z",
+    "lastStationsCompleteSync": "2026-12-11T13:02:51.583Z",
+    "lastAircraftSync": "2026-12-11T13:02:52.500Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
