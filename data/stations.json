@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T13:02:52.507Z",
+  "generatedAt": "2026-12-11T17:02:52.266Z",
   "sourceStations": [
     {
       "id": 1,
@@ -51,7 +51,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1"
     },
     {
@@ -103,7 +103,7 @@
       "base": "St.-Marien-Hospital Lünen",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-28",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=8&show=1"
     },
     {
@@ -116,7 +116,7 @@
       "base": "Berufsgenossenschaftl. Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-02",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=9&show=1"
     },
     {
@@ -155,7 +155,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-10",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1"
     },
     {
@@ -682,13 +682,13 @@
       "id": 53,
       "category": "RTH",
       "callsign": "Christoph 61",
-      "registration": "D-HYAE",
-      "regKey": "DHYAE",
+      "registration": "D-HSAN",
+      "regKey": "DHSAN",
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-02",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=53&show=1"
     },
     {
@@ -935,7 +935,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1"
     },
     {
@@ -1262,7 +1262,6 @@
     "DHXFV": "3e0ff3",
     "DHXFW": "3e0ff4",
     "DHXFX": "3e0ff5",
-    "DHYAE": "3e1204",
     "DHYAG": "3e1206",
     "DHYAH": "3e1207",
     "DHYAK": "3e120a",
@@ -1421,7 +1420,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167c",
@@ -1489,7 +1488,7 @@
       "base": "St.-Marien-Hospital Lünen",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-28",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=8&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0f5d",
@@ -1506,7 +1505,7 @@
       "base": "Berufsgenossenschaftl. Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-02",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=9&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1685",
@@ -1557,7 +1556,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-10",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167e",
@@ -2214,18 +2213,18 @@
       "id": 53,
       "category": "RTH",
       "callsign": "Christoph 61",
-      "registration": "D-HYAE",
-      "regKey": "DHYAE",
+      "registration": "D-HSAN",
+      "regKey": "DHSAN",
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-02",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=53&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e1204",
+      "icao": "3e0235",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1204"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0235"
     },
     {
       "id": 54,
@@ -2781,7 +2780,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1211",
@@ -2858,9 +2857,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-11T13:02:51.583Z",
-    "lastStationsCompleteSync": "2026-12-11T13:02:51.583Z",
-    "lastAircraftSync": "2026-12-11T13:02:52.500Z",
+    "lastStationsSync": "2026-12-11T17:02:51.164Z",
+    "lastStationsCompleteSync": "2026-12-11T17:02:51.164Z",
+    "lastAircraftSync": "2026-12-11T17:02:52.259Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
