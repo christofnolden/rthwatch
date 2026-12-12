@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T13:02:52.382Z",
+  "generatedAt": "2026-12-12T17:02:52.031Z",
   "sourceStations": [
     {
       "id": 1,
@@ -103,7 +103,7 @@
       "base": "St.-Marien-Hospital Lünen",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-12",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=8&show=1"
     },
     {
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-12",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -1489,7 +1489,7 @@
       "base": "St.-Marien-Hospital Lünen",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-12",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=8&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0f5d",
@@ -1574,7 +1574,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-12",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-12T13:02:51.249Z",
-    "lastStationsCompleteSync": "2026-12-12T13:02:51.249Z",
-    "lastAircraftSync": "2026-12-12T13:02:52.375Z",
+    "lastStationsSync": "2026-12-12T17:02:51.061Z",
+    "lastStationsCompleteSync": "2026-12-12T17:02:51.061Z",
+    "lastAircraftSync": "2026-12-12T17:02:52.023Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
