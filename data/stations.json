@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T08:30:53.194Z",
+  "generatedAt": "2026-12-12T09:02:52.886Z",
   "sourceStations": [
     {
       "id": 1,
@@ -682,8 +682,8 @@
       "id": 53,
       "category": "RTH",
       "callsign": "Christoph 61",
-      "registration": "D-HSAN",
-      "regKey": "DHSAN",
+      "registration": "D-HLDM",
+      "regKey": "DHLDM",
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
@@ -1216,6 +1216,7 @@
     "DHJLA": "3deb82",
     "DHJLB": "3deb83",
     "DHKGD": "3deda7",
+    "DHLDM": "3df006",
     "DHLFR": "3df03f",
     "DHLGB": "3df049",
     "DHOEM": "3df80c",
@@ -2213,8 +2214,8 @@
       "id": 53,
       "category": "RTH",
       "callsign": "Christoph 61",
-      "registration": "D-HSAN",
-      "regKey": "DHSAN",
+      "registration": "D-HLDM",
+      "regKey": "DHLDM",
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
@@ -2222,9 +2223,9 @@
       "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=53&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0235",
+      "icao": "3df006",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0235"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3df006"
     },
     {
       "id": 54,
@@ -2857,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-11T17:02:51.164Z",
-    "lastStationsCompleteSync": "2026-12-11T17:02:51.164Z",
-    "lastAircraftSync": "2026-12-12T08:30:53.183Z",
+    "lastStationsSync": "2026-12-12T09:02:51.944Z",
+    "lastStationsCompleteSync": "2026-12-12T09:02:51.944Z",
+    "lastAircraftSync": "2026-12-12T09:02:52.879Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
