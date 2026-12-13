@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T08:30:53.184Z",
+  "generatedAt": "2026-12-13T09:02:51.751Z",
   "sourceStations": [
     {
       "id": 1,
@@ -570,7 +570,7 @@
       "location": "Zwickau",
       "base": "Heinrich-Braun-Klinikum Zwickau gGmbH",
       "operator": "ADAC Luftrettung",
-      "helicopterType": "Airbus Helicopters H135",
+      "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
       "sightingDate": "2026-12-02",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=44&show=1"
     },
@@ -687,7 +687,7 @@
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
-      "helicopterType": "Airbus Helicopters EC 135",
+      "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
       "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=53&show=1"
     },
@@ -2100,7 +2100,7 @@
       "location": "Zwickau",
       "base": "Heinrich-Braun-Klinikum Zwickau gGmbH",
       "operator": "ADAC Luftrettung",
-      "helicopterType": "Airbus Helicopters H135",
+      "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
       "sightingDate": "2026-12-02",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=44&show=1",
       "assignmentSource": "rth.info",
@@ -2219,7 +2219,7 @@
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
-      "helicopterType": "Airbus Helicopters EC 135",
+      "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
       "sightingDate": "2026-12-11",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=53&show=1",
       "assignmentSource": "rth.info",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-12T17:02:51.061Z",
-    "lastStationsCompleteSync": "2026-12-12T17:02:51.061Z",
-    "lastAircraftSync": "2026-12-13T08:30:53.177Z",
+    "lastStationsSync": "2026-12-13T09:02:50.999Z",
+    "lastStationsCompleteSync": "2026-12-13T09:02:50.999Z",
+    "lastAircraftSync": "2026-12-13T09:02:51.744Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
