@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T08:30:53.092Z",
+  "generatedAt": "2026-12-14T09:02:53.113Z",
   "sourceStations": [
     {
       "id": 1,
@@ -310,7 +310,7 @@
       "location": "Rheine",
       "base": "Luftrettungszentrum Rheine",
       "operator": "ADAC Luftrettung",
-      "helicopterType": "Airbus Helicopters EC 135",
+      "helicopterType": "Airbus Helicopters H135",
       "sightingDate": "2026-12-12",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=24&show=1"
     },
@@ -682,13 +682,13 @@
       "id": 53,
       "category": "RTH",
       "callsign": "Christoph 61",
-      "registration": "D-HLDM",
-      "regKey": "DHLDM",
+      "registration": "D-HYAO",
+      "regKey": "DHYAO",
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-12",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=53&show=1"
     },
     {
@@ -1216,7 +1216,6 @@
     "DHJLA": "3deb82",
     "DHJLB": "3deb83",
     "DHKGD": "3deda7",
-    "DHLDM": "3df006",
     "DHLFR": "3df03f",
     "DHLGB": "3df049",
     "DHOEM": "3df80c",
@@ -1267,6 +1266,7 @@
     "DHYAH": "3e1207",
     "DHYAK": "3e120a",
     "DHYAL": "3e120b",
+    "DHYAO": "3e120e",
     "DHYAQ": "3e1210",
     "DHYAR": "3e1211",
     "DHYAS": "3e1212",
@@ -2214,18 +2214,18 @@
       "id": 53,
       "category": "RTH",
       "callsign": "Christoph 61",
-      "registration": "D-HLDM",
-      "regKey": "DHLDM",
+      "registration": "D-HYAO",
+      "regKey": "DHYAO",
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-12",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=53&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3df006",
+      "icao": "3e120e",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3df006"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e120e"
     },
     {
       "id": 54,
@@ -2474,7 +2474,7 @@
       "location": "Rheine",
       "base": "Luftrettungszentrum Rheine",
       "operator": "ADAC Luftrettung",
-      "helicopterType": "Airbus Helicopters EC 135",
+      "helicopterType": "Airbus Helicopters H135",
       "sightingDate": "2026-12-12",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=24&show=1",
       "assignmentSource": "rth.info",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-13T17:02:51.488Z",
-    "lastStationsCompleteSync": "2026-12-13T17:02:51.488Z",
-    "lastAircraftSync": "2026-12-14T08:30:53.085Z",
+    "lastStationsSync": "2026-12-14T09:02:52.225Z",
+    "lastStationsCompleteSync": "2026-12-14T09:02:52.225Z",
+    "lastAircraftSync": "2026-12-14T09:02:53.106Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
