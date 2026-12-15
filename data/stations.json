@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T08:31:04.469Z",
+  "generatedAt": "2026-12-15T09:02:51.679Z",
   "sourceStations": [
     {
       "id": 1,
@@ -129,7 +129,7 @@
       "base": "St. Elisabeth Krankenhaus",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H135 im Wechsel mit / alternativ auch: Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-05",
+      "sightingDate": "2026-12-14",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=10&show=1"
     },
     {
@@ -311,7 +311,7 @@
       "base": "Luftrettungszentrum Rheine",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-12-12",
+      "sightingDate": "2026-12-14",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=24&show=1"
     },
     {
@@ -1523,7 +1523,7 @@
       "base": "St. Elisabeth Krankenhaus",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H135 im Wechsel mit / alternativ auch: Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-05",
+      "sightingDate": "2026-12-14",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=10&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0f94",
@@ -2475,7 +2475,7 @@
       "base": "Luftrettungszentrum Rheine",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-12-12",
+      "sightingDate": "2026-12-14",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=24&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0f9a",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-14T17:02:51.321Z",
-    "lastStationsCompleteSync": "2026-12-14T17:02:51.321Z",
-    "lastAircraftSync": "2026-12-15T08:31:04.461Z",
+    "lastStationsSync": "2026-12-15T09:02:50.832Z",
+    "lastStationsCompleteSync": "2026-12-15T09:02:50.832Z",
+    "lastAircraftSync": "2026-12-15T09:02:51.672Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
