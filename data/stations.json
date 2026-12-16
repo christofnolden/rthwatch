@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T08:30:53.185Z",
+  "generatedAt": "2026-12-16T09:02:52.718Z",
   "sourceStations": [
     {
       "id": 1,
@@ -272,7 +272,7 @@
       "base": "Flugplatz Merzbrück ( EDKA )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-24",
+      "sightingDate": "2026-12-15",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=21&show=1"
     },
     {
@@ -1078,7 +1078,7 @@
       "base": "Luftrettungszentrum am Klinikum Augsburg",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-03",
+      "sightingDate": "2026-12-15",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=143&show=1"
     },
     {
@@ -1998,7 +1998,7 @@
       "base": "Luftrettungszentrum am Klinikum Augsburg",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-03",
+      "sightingDate": "2026-12-15",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=143&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0f91",
@@ -2457,7 +2457,7 @@
       "base": "Flugplatz Merzbrück ( EDKA )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-24",
+      "sightingDate": "2026-12-15",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=21&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0f5f",
@@ -2857,9 +2857,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-15T17:02:50.684Z",
-    "lastStationsCompleteSync": "2026-12-15T17:02:50.684Z",
-    "lastAircraftSync": "2026-12-16T08:30:53.178Z",
+    "lastStationsSync": "2026-12-16T09:02:51.795Z",
+    "lastStationsCompleteSync": "2026-12-16T09:02:51.795Z",
+    "lastAircraftSync": "2026-12-16T09:02:52.711Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
