@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T09:02:52.718Z",
+  "generatedAt": "2026-12-16T13:02:53.979Z",
   "sourceStations": [
     {
       "id": 1,
@@ -38,7 +38,7 @@
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-16",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1"
     },
     {
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-14",
+      "sightingDate": "2026-12-16",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -448,13 +448,13 @@
       "id": 35,
       "category": "RTH",
       "callsign": "Christoph 35",
-      "registration": "D-HZSJ",
-      "regKey": "DHZSJ",
+      "registration": "D-HZSI",
+      "regKey": "DHZSI",
       "location": "Brandenburg (Havel)",
       "base": "Luftrettungszentrum Brandenburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-08",
+      "sightingDate": "2026-12-16",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=35&show=1"
     },
     {
@@ -1059,13 +1059,13 @@
       "id": 122,
       "category": "ITH",
       "callsign": "Christoph Mittelhessen",
-      "registration": "D-HFLG",
-      "regKey": "DHFLG",
+      "registration": "D-HNHA",
+      "regKey": "DHNHA",
       "location": "Reichelsheim (Wetterau)",
       "base": "Flugplatz Reichelsheim (Wetterau) ( EDFB )",
       "operator": "Johanniter Luftrettung",
       "helicopterType": "Airbus Helicopters EC 155 im Wechsel mit / alternativ auch: Aérospatiale/ Sud Aviation SA 365",
-      "sightingDate": "2026-11-22",
+      "sightingDate": "2026-12-16",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=122&show=1"
     },
     {
@@ -1207,7 +1207,6 @@
     "DHDSX": "3ddc77",
     "DHDSY": "3ddc78",
     "DHDSZ": "3ddc79",
-    "DHFLG": "3de0f8",
     "DHFOG": "3de146",
     "DHGYN": "3de4f5",
     "DHHBG": "3de53c",
@@ -1218,6 +1217,7 @@
     "DHKGD": "3deda7",
     "DHLFR": "3df03f",
     "DHLGB": "3df049",
+    "DHNHA": "3df5aa",
     "DHOEM": "3df80c",
     "DHRAC": "3dff86",
     "DHRTB": "3e0173",
@@ -1278,7 +1278,7 @@
     "DHZSE": "3e167c",
     "DHZSF": "3e167d",
     "DHZSG": "3e167e",
-    "DHZSJ": "3e1681",
+    "DHZSI": "3e1680",
     "DHZSK": "3e1682",
     "DHZSM": "3e1684",
     "DHZSN": "3e1685",
@@ -1403,7 +1403,7 @@
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-16",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167d",
@@ -1573,7 +1573,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-14",
+      "sightingDate": "2026-12-16",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -1907,18 +1907,18 @@
       "id": 35,
       "category": "RTH",
       "callsign": "Christoph 35",
-      "registration": "D-HZSJ",
-      "regKey": "DHZSJ",
+      "registration": "D-HZSI",
+      "regKey": "DHZSI",
       "location": "Brandenburg (Havel)",
       "base": "Luftrettungszentrum Brandenburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-11-08",
+      "sightingDate": "2026-12-16",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=35&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e1681",
+      "icao": "3e1680",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1681"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1680"
     },
     {
       "id": 36,
@@ -2570,18 +2570,18 @@
       "id": 122,
       "category": "ITH",
       "callsign": "Christoph Mittelhessen",
-      "registration": "D-HFLG",
-      "regKey": "DHFLG",
+      "registration": "D-HNHA",
+      "regKey": "DHNHA",
       "location": "Reichelsheim (Wetterau)",
       "base": "Flugplatz Reichelsheim (Wetterau) ( EDFB )",
       "operator": "Johanniter Luftrettung",
       "helicopterType": "Airbus Helicopters EC 155 im Wechsel mit / alternativ auch: Aérospatiale/ Sud Aviation SA 365",
-      "sightingDate": "2026-11-22",
+      "sightingDate": "2026-12-16",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=122&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3de0f8",
+      "icao": "3df5aa",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3de0f8"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3df5aa"
     },
     {
       "id": 64,
@@ -2857,9 +2857,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-16T09:02:51.795Z",
-    "lastStationsCompleteSync": "2026-12-16T09:02:51.795Z",
-    "lastAircraftSync": "2026-12-16T09:02:52.711Z",
+    "lastStationsSync": "2026-12-16T13:02:52.846Z",
+    "lastStationsCompleteSync": "2026-12-16T13:02:52.846Z",
+    "lastAircraftSync": "2026-12-16T13:02:53.972Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
