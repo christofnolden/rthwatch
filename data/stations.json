@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T13:02:51.809Z",
+  "generatedAt": "2026-12-17T17:02:52.671Z",
   "sourceStations": [
     {
       "id": 1,
@@ -51,7 +51,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1"
     },
     {
@@ -376,7 +376,7 @@
       "base": "Bundeswehrkrankenhaus Hamburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=29&show=1"
     },
     {
@@ -812,13 +812,13 @@
       "id": 63,
       "category": "RTH",
       "callsign": "Christoph 63",
-      "registration": "D-HSAN",
-      "regKey": "DHSAN",
+      "registration": "D-HYAE",
+      "regKey": "DHYAE",
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-10",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=63&show=1"
     },
     {
@@ -935,7 +935,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1"
     },
     {
@@ -1226,7 +1226,6 @@
     "DHRTG": "3e0178",
     "DHRTH": "3e0179",
     "DHRTJ": "3e017b",
-    "DHSAN": "3e0235",
     "DHSHP": "3e02ed",
     "DHVBO": "3e0a3c",
     "DHWFH": "3e0d41",
@@ -1261,6 +1260,7 @@
     "DHXFV": "3e0ff3",
     "DHXFW": "3e0ff4",
     "DHXFX": "3e0ff5",
+    "DHYAE": "3e1204",
     "DHYAG": "3e1206",
     "DHYAH": "3e1207",
     "DHYAK": "3e120a",
@@ -1420,7 +1420,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167c",
@@ -1811,7 +1811,7 @@
       "base": "Bundeswehrkrankenhaus Hamburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=29&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1679",
@@ -2247,18 +2247,18 @@
       "id": 63,
       "category": "RTH",
       "callsign": "Christoph 63",
-      "registration": "D-HSAN",
-      "regKey": "DHSAN",
+      "registration": "D-HYAE",
+      "regKey": "DHYAE",
       "location": "Schkeuditz- Dölzig",
       "base": "Luftrettungszentrum Dölzig",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-10",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=63&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0235",
+      "icao": "3e1204",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0235"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1204"
     },
     {
       "id": 161,
@@ -2780,7 +2780,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1211",
@@ -2857,9 +2857,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-17T13:02:50.316Z",
-    "lastStationsCompleteSync": "2026-12-17T13:02:50.316Z",
-    "lastAircraftSync": "2026-12-17T13:02:51.802Z",
+    "lastStationsSync": "2026-12-17T17:02:51.279Z",
+    "lastStationsCompleteSync": "2026-12-17T17:02:51.279Z",
+    "lastAircraftSync": "2026-12-17T17:02:52.664Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
