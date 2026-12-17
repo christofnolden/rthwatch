@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T09:02:52.687Z",
+  "generatedAt": "2026-12-17T13:02:51.809Z",
   "sourceStations": [
     {
       "id": 1,
@@ -155,7 +155,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1"
     },
     {
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-16",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -441,7 +441,7 @@
       "base": "KMG Klinikum Güstrow",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=34&show=1"
     },
     {
@@ -1556,7 +1556,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-11",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167e",
@@ -1573,7 +1573,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-16",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -1896,7 +1896,7 @@
       "base": "KMG Klinikum Güstrow",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-17",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=34&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1682",
@@ -2857,9 +2857,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-17T09:02:51.829Z",
-    "lastStationsCompleteSync": "2026-12-17T09:02:51.829Z",
-    "lastAircraftSync": "2026-12-17T09:02:52.680Z",
+    "lastStationsSync": "2026-12-17T13:02:50.316Z",
+    "lastStationsCompleteSync": "2026-12-17T13:02:50.316Z",
+    "lastAircraftSync": "2026-12-17T13:02:51.802Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
