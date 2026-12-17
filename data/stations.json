@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T08:31:00.991Z",
+  "generatedAt": "2026-12-17T09:02:52.687Z",
   "sourceStations": [
     {
       "id": 1,
@@ -1059,8 +1059,8 @@
       "id": 122,
       "category": "ITH",
       "callsign": "Christoph Mittelhessen",
-      "registration": "D-HNHA",
-      "regKey": "DHNHA",
+      "registration": "D-HFLG",
+      "regKey": "DHFLG",
       "location": "Reichelsheim (Wetterau)",
       "base": "Flugplatz Reichelsheim (Wetterau) ( EDFB )",
       "operator": "Johanniter Luftrettung",
@@ -1207,6 +1207,7 @@
     "DHDSX": "3ddc77",
     "DHDSY": "3ddc78",
     "DHDSZ": "3ddc79",
+    "DHFLG": "3de0f8",
     "DHFOG": "3de146",
     "DHGYN": "3de4f5",
     "DHHBG": "3de53c",
@@ -1217,7 +1218,6 @@
     "DHKGD": "3deda7",
     "DHLFR": "3df03f",
     "DHLGB": "3df049",
-    "DHNHA": "3df5aa",
     "DHOEM": "3df80c",
     "DHRAC": "3dff86",
     "DHRTB": "3e0173",
@@ -2570,8 +2570,8 @@
       "id": 122,
       "category": "ITH",
       "callsign": "Christoph Mittelhessen",
-      "registration": "D-HNHA",
-      "regKey": "DHNHA",
+      "registration": "D-HFLG",
+      "regKey": "DHFLG",
       "location": "Reichelsheim (Wetterau)",
       "base": "Flugplatz Reichelsheim (Wetterau) ( EDFB )",
       "operator": "Johanniter Luftrettung",
@@ -2579,9 +2579,9 @@
       "sightingDate": "2026-12-16",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=122&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3df5aa",
+      "icao": "3de0f8",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3df5aa"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3de0f8"
     },
     {
       "id": 64,
@@ -2857,9 +2857,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-16T17:02:52.528Z",
-    "lastStationsCompleteSync": "2026-12-16T17:02:52.528Z",
-    "lastAircraftSync": "2026-12-17T08:31:00.984Z",
+    "lastStationsSync": "2026-12-17T09:02:51.829Z",
+    "lastStationsCompleteSync": "2026-12-17T09:02:51.829Z",
+    "lastAircraftSync": "2026-12-17T09:02:52.680Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
