@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T13:02:52.713Z",
+  "generatedAt": "2026-12-18T17:02:51.820Z",
   "sourceStations": [
     {
       "id": 1,
@@ -77,7 +77,7 @@
       "base": "Klinikum Links der Weser",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-18",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=6&show=1"
     },
     {
@@ -155,7 +155,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-18",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1"
     },
     {
@@ -1454,7 +1454,7 @@
       "base": "Klinikum Links der Weser",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-18",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=6&show=1",
       "assignmentSource": "rth.info",
       "icao": "3df049",
@@ -1556,7 +1556,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-18",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167e",
@@ -2857,9 +2857,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-18T13:02:51.687Z",
-    "lastStationsCompleteSync": "2026-12-18T13:02:51.687Z",
-    "lastAircraftSync": "2026-12-18T13:02:52.705Z",
+    "lastStationsSync": "2026-12-18T17:02:50.745Z",
+    "lastStationsCompleteSync": "2026-12-18T17:02:50.745Z",
+    "lastAircraftSync": "2026-12-18T17:02:51.813Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
