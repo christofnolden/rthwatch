@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T08:30:52.590Z",
+  "generatedAt": "2026-12-18T09:02:50.724Z",
   "sourceStations": [
     {
       "id": 1,
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-18",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -1573,7 +1573,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-18",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -2857,9 +2857,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-17T17:02:51.279Z",
-    "lastStationsCompleteSync": "2026-12-17T17:02:51.279Z",
-    "lastAircraftSync": "2026-12-18T08:30:52.583Z",
+    "lastStationsSync": "2026-12-18T09:02:49.782Z",
+    "lastStationsCompleteSync": "2026-12-18T09:02:49.782Z",
+    "lastAircraftSync": "2026-12-18T09:02:50.716Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
