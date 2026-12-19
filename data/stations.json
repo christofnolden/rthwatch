@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T09:02:51.233Z",
+  "generatedAt": "2026-12-19T13:02:51.031Z",
   "sourceStations": [
     {
       "id": 1,
@@ -155,7 +155,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-18",
+      "sightingDate": "2026-12-19",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1"
     },
     {
@@ -948,7 +948,7 @@
       "base": "Flughafen Dortmund-Wickede ( EDLW )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-22",
+      "sightingDate": "2026-12-19",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=73&show=1"
     },
     {
@@ -1557,7 +1557,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-18",
+      "sightingDate": "2026-12-19",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167e",
@@ -2441,7 +2441,7 @@
       "base": "Flughafen Dortmund-Wickede ( EDLW )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-22",
+      "sightingDate": "2026-12-19",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=73&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0fe0",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-19T09:02:50.338Z",
-    "lastStationsCompleteSync": "2026-12-19T09:02:50.338Z",
-    "lastAircraftSync": "2026-12-19T09:02:51.226Z",
+    "lastStationsSync": "2026-12-19T13:02:50.127Z",
+    "lastStationsCompleteSync": "2026-12-19T13:02:50.127Z",
+    "lastAircraftSync": "2026-12-19T13:02:51.021Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
