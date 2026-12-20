@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T09:02:51.086Z",
+  "generatedAt": "2026-12-20T13:02:51.572Z",
   "sourceStations": [
     {
       "id": 1,
@@ -1052,7 +1052,7 @@
       "base": "Flugplatz Latsch bei Weiden/Opf. ( EDQW )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-08-17",
+      "sightingDate": "2026-12-20",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=121&show=1"
     },
     {
@@ -2373,7 +2373,7 @@
       "base": "Flugplatz Latsch bei Weiden/Opf. ( EDQW )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-08-17",
+      "sightingDate": "2026-12-20",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=121&show=1",
       "assignmentSource": "rth.info",
       "icao": "3ddc4b",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-20T09:02:50.209Z",
-    "lastStationsCompleteSync": "2026-12-20T09:02:50.209Z",
-    "lastAircraftSync": "2026-12-20T09:02:51.079Z",
+    "lastStationsSync": "2026-12-20T13:02:50.658Z",
+    "lastStationsCompleteSync": "2026-12-20T13:02:50.658Z",
+    "lastAircraftSync": "2026-12-20T13:02:51.565Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
