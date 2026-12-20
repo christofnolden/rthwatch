@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T13:02:51.572Z",
+  "generatedAt": "2026-12-20T17:02:51.159Z",
   "sourceStations": [
     {
       "id": 1,
@@ -51,7 +51,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-20",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1"
     },
     {
@@ -220,7 +220,7 @@
       "base": "Flugplatz Durach ( EDMK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-11-20",
+      "sightingDate": "2026-12-20",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=17&show=1"
     },
     {
@@ -935,7 +935,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-20",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1"
     },
     {
@@ -1421,7 +1421,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-20",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167c",
@@ -1642,7 +1642,7 @@
       "base": "Flugplatz Durach ( EDMK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-11-20",
+      "sightingDate": "2026-12-20",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=17&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1688",
@@ -2781,7 +2781,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-20",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1211",
@@ -2858,9 +2858,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-20T13:02:50.658Z",
-    "lastStationsCompleteSync": "2026-12-20T13:02:50.658Z",
-    "lastAircraftSync": "2026-12-20T13:02:51.565Z",
+    "lastStationsSync": "2026-12-20T17:02:50.223Z",
+    "lastStationsCompleteSync": "2026-12-20T17:02:50.223Z",
+    "lastAircraftSync": "2026-12-20T17:02:51.152Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
