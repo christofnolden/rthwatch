@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T17:02:51.159Z",
+  "generatedAt": "2026-12-21T08:30:54.292Z",
   "sourceStations": [
     {
       "id": 1,
@@ -1285,6 +1285,7 @@
     "DHZSN": "3e1685",
     "DHZSO": "3e1686",
     "DHZSQ": "3e1688",
+    "LXHEY": "4d028b",
     "LXHHO": "4d028c",
     "LXHLP": "4d021b",
     "PHHIP": "486a31",
@@ -1322,9 +1323,9 @@
       "sightingDate": "2026-12-19",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=100&show=1",
       "assignmentSource": "rth.info",
-      "icao": null,
-      "mappingSource": null,
-      "adsbUrl": null
+      "icao": "4d028b",
+      "mappingSource": "tar1090",
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=4d028b"
     },
     {
       "id": 101,
@@ -2860,7 +2861,7 @@
   "status": {
     "lastStationsSync": "2026-12-20T17:02:50.223Z",
     "lastStationsCompleteSync": "2026-12-20T17:02:50.223Z",
-    "lastAircraftSync": "2026-12-20T17:02:51.152Z",
+    "lastAircraftSync": "2026-12-21T08:30:54.285Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
@@ -2878,7 +2879,7 @@
     },
     "timezone": "Europe/Berlin",
     "total": 92,
-    "mapped": 91,
+    "mapped": 92,
     "noRegistration": 0
   }
 }
