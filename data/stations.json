@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T08:30:54.292Z",
+  "generatedAt": "2026-12-21T09:02:51.410Z",
   "sourceStations": [
     {
       "id": 1,
@@ -805,7 +805,7 @@
       "base": "Luftrettungszentrum Gießen, Lahnstraße",
       "operator": "Johanniter Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2) im Wechsel mit / alternativ auch: Airbus Helicopters EC 155",
-      "sightingDate": "2026-12-01",
+      "sightingDate": "2026-12-21",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=62&show=1"
     },
     {
@@ -2510,7 +2510,7 @@
       "base": "Luftrettungszentrum Gießen, Lahnstraße",
       "operator": "Johanniter Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2) im Wechsel mit / alternativ auch: Airbus Helicopters EC 155",
-      "sightingDate": "2026-12-01",
+      "sightingDate": "2026-12-21",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=62&show=1",
       "assignmentSource": "rth.info",
       "icao": "3deb82",
@@ -2859,8 +2859,8 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-20T17:02:50.223Z",
-    "lastStationsCompleteSync": "2026-12-20T17:02:50.223Z",
+    "lastStationsSync": "2026-12-21T09:02:51.402Z",
+    "lastStationsCompleteSync": "2026-12-21T09:02:51.402Z",
     "lastAircraftSync": "2026-12-21T08:30:54.285Z",
     "lastStationsError": "",
     "lastAircraftError": "",
