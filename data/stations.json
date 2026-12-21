@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T13:02:51.491Z",
+  "generatedAt": "2026-12-21T17:02:52.473Z",
   "sourceStations": [
     {
       "id": 1,
@@ -84,13 +84,13 @@
       "id": 7,
       "category": "RTH",
       "callsign": "Christoph 7",
-      "registration": "D-HZSC",
-      "regKey": "DHZSC",
+      "registration": "D-HVBR",
+      "regKey": "DHVBR",
       "location": "Kassel",
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-21",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1"
     },
     {
@@ -214,13 +214,13 @@
       "id": 17,
       "category": "RTH",
       "callsign": "Christoph 17",
-      "registration": "D-HZSQ",
-      "regKey": "DHZSQ",
+      "registration": "D-HZSR",
+      "regKey": "DHZSR",
       "location": "Kempten (Allgäu)",
       "base": "Flugplatz Durach ( EDMK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-12-20",
+      "sightingDate": "2026-12-21",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=17&show=1"
     },
     {
@@ -1229,6 +1229,7 @@
     "DHRTJ": "3e017b",
     "DHSHP": "3e02ed",
     "DHVBO": "3e0a3c",
+    "DHVBR": "3e0a3f",
     "DHWFH": "3e0d41",
     "DHXAB": "3e0f5d",
     "DHXAC": "3e0f5e",
@@ -1275,7 +1276,6 @@
     "DHYAW": "3e1216",
     "DHYAX": "3e1217",
     "DHZSB": "3e1679",
-    "DHZSC": "3e167a",
     "DHZSE": "3e167c",
     "DHZSF": "3e167d",
     "DHZSG": "3e167e",
@@ -1284,7 +1284,7 @@
     "DHZSM": "3e1684",
     "DHZSN": "3e1685",
     "DHZSO": "3e1686",
-    "DHZSQ": "3e1688",
+    "DHZSR": "3e1689",
     "LXHEY": "4d028b",
     "LXHHO": "4d028c",
     "LXHLP": "4d021b",
@@ -1467,18 +1467,18 @@
       "id": 7,
       "category": "RTH",
       "callsign": "Christoph 7",
-      "registration": "D-HZSC",
-      "regKey": "DHZSC",
+      "registration": "D-HVBR",
+      "regKey": "DHVBR",
       "location": "Kassel",
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-08",
+      "sightingDate": "2026-12-21",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e167a",
+      "icao": "3e0a3f",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e167a"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0a3f"
     },
     {
       "id": 8,
@@ -1637,18 +1637,18 @@
       "id": 17,
       "category": "RTH",
       "callsign": "Christoph 17",
-      "registration": "D-HZSQ",
-      "regKey": "DHZSQ",
+      "registration": "D-HZSR",
+      "regKey": "DHZSR",
       "location": "Kempten (Allgäu)",
       "base": "Flugplatz Durach ( EDMK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-12-20",
+      "sightingDate": "2026-12-21",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=17&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e1688",
+      "icao": "3e1689",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1688"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1689"
     },
     {
       "id": 18,
@@ -2859,9 +2859,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-21T13:02:51.484Z",
-    "lastStationsCompleteSync": "2026-12-21T13:02:51.484Z",
-    "lastAircraftSync": "2026-12-21T08:30:54.285Z",
+    "lastStationsSync": "2026-12-21T17:02:51.505Z",
+    "lastStationsCompleteSync": "2026-12-21T17:02:51.505Z",
+    "lastAircraftSync": "2026-12-21T17:02:52.466Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
