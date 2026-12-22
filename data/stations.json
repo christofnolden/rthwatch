@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T09:02:52.539Z",
+  "generatedAt": "2026-12-22T13:02:57.898Z",
   "sourceStations": [
     {
       "id": 1,
@@ -19,13 +19,13 @@
       "id": 2,
       "category": "RTH",
       "callsign": "Christoph 2",
-      "registration": "D-HZSM",
-      "regKey": "DHZSM",
+      "registration": "D-HZSC",
+      "regKey": "DHZSC",
       "location": "Frankfurt (Main)",
       "base": "Berufsgenossenschaftliche Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-03",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=2&show=1"
     },
     {
@@ -727,7 +727,7 @@
       "base": "Johannes-Gutenberg- Universitätsklinikum Mainz",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-15",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=56&show=1"
     },
     {
@@ -844,7 +844,7 @@
       "base": "Berufsgenossenschaftl. Unfallklinik",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-10",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=65&show=1"
     },
     {
@@ -1276,12 +1276,12 @@
     "DHYAW": "3e1216",
     "DHYAX": "3e1217",
     "DHZSB": "3e1679",
+    "DHZSC": "3e167a",
     "DHZSE": "3e167c",
     "DHZSF": "3e167d",
     "DHZSG": "3e167e",
     "DHZSI": "3e1680",
     "DHZSK": "3e1682",
-    "DHZSM": "3e1684",
     "DHZSN": "3e1685",
     "DHZSO": "3e1686",
     "DHZSR": "3e1689",
@@ -1382,18 +1382,18 @@
       "id": 2,
       "category": "RTH",
       "callsign": "Christoph 2",
-      "registration": "D-HZSM",
-      "regKey": "DHZSM",
+      "registration": "D-HZSC",
+      "regKey": "DHZSC",
       "location": "Frankfurt (Main)",
       "base": "Berufsgenossenschaftliche Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-03",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=2&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e1684",
+      "icao": "3e167a",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1684"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e167a"
     },
     {
       "id": 3,
@@ -2357,7 +2357,7 @@
       "base": "Johannes-Gutenberg- Universitätsklinikum Mainz",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-15",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=56&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1215",
@@ -2612,7 +2612,7 @@
       "base": "Berufsgenossenschaftl. Unfallklinik",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-10",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=65&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1207",
@@ -2859,9 +2859,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-22T09:02:51.691Z",
-    "lastStationsCompleteSync": "2026-12-22T09:02:51.691Z",
-    "lastAircraftSync": "2026-12-22T09:02:52.532Z",
+    "lastStationsSync": "2026-12-22T13:02:56.877Z",
+    "lastStationsCompleteSync": "2026-12-22T13:02:56.877Z",
+    "lastAircraftSync": "2026-12-22T13:02:57.891Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
