@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T13:02:57.898Z",
+  "generatedAt": "2026-12-22T17:02:52.611Z",
   "sourceStations": [
     {
       "id": 1,
@@ -51,7 +51,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-20",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1"
     },
     {
@@ -441,7 +441,7 @@
       "base": "KMG Klinikum Güstrow",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=34&show=1"
     },
     {
@@ -454,7 +454,7 @@
       "base": "Luftrettungszentrum Brandenburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-16",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=35&show=1"
     },
     {
@@ -1137,13 +1137,13 @@
       "id": 171,
       "category": "ITH",
       "callsign": "Air Rescue Nürburgring",
-      "registration": "D-HFOG",
-      "regKey": "DHFOG",
+      "registration": "D-HNHA",
+      "regKey": "DHNHA",
       "location": "Adenau",
       "base": "Medical Center Nürburgring",
       "operator": "Johanniter Luftrettung",
       "helicopterType": "Aérospatiale/ Sud Aviation SA 365",
-      "sightingDate": "2026-11-22",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=171&show=1"
     },
     {
@@ -1208,7 +1208,6 @@
     "DHDSY": "3ddc78",
     "DHDSZ": "3ddc79",
     "DHFLG": "3de0f8",
-    "DHFOG": "3de146",
     "DHGYN": "3de4f5",
     "DHHBG": "3de53c",
     "DHHTS": "3de71c",
@@ -1218,6 +1217,7 @@
     "DHKGD": "3deda7",
     "DHLFR": "3df03f",
     "DHLGB": "3df049",
+    "DHNHA": "3df5aa",
     "DHOEM": "3df80c",
     "DHRAC": "3dff86",
     "DHRTB": "3e0173",
@@ -1348,18 +1348,18 @@
       "id": 171,
       "category": "ITH",
       "callsign": "Air Rescue Nürburgring",
-      "registration": "D-HFOG",
-      "regKey": "DHFOG",
+      "registration": "D-HNHA",
+      "regKey": "DHNHA",
       "location": "Adenau",
       "base": "Medical Center Nürburgring",
       "operator": "Johanniter Luftrettung",
       "helicopterType": "Aérospatiale/ Sud Aviation SA 365",
-      "sightingDate": "2026-11-22",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=171&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3de146",
+      "icao": "3df5aa",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3de146"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3df5aa"
     },
     {
       "id": 1,
@@ -1422,7 +1422,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-20",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167c",
@@ -1898,7 +1898,7 @@
       "base": "KMG Klinikum Güstrow",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=34&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1682",
@@ -1915,7 +1915,7 @@
       "base": "Luftrettungszentrum Brandenburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-16",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=35&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1680",
@@ -2859,9 +2859,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-22T13:02:56.877Z",
-    "lastStationsCompleteSync": "2026-12-22T13:02:56.877Z",
-    "lastAircraftSync": "2026-12-22T13:02:57.891Z",
+    "lastStationsSync": "2026-12-22T17:02:51.755Z",
+    "lastStationsCompleteSync": "2026-12-22T17:02:51.755Z",
+    "lastAircraftSync": "2026-12-22T17:02:52.604Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
