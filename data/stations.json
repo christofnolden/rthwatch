@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T08:30:54.435Z",
+  "generatedAt": "2026-12-22T09:02:52.539Z",
   "sourceStations": [
     {
       "id": 1,
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-20",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -851,13 +851,13 @@
       "id": 66,
       "category": "ITH",
       "callsign": "Christoph Niedersachsen",
-      "registration": "D-HXFK",
-      "regKey": "DHXFK",
+      "registration": "D-HXFA",
+      "regKey": "DHXFA",
       "location": "Hannover",
       "base": "Flughafen Hannover-Langenhagen Intl. ( EDDV )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-05",
+      "sightingDate": "2026-12-21",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=66&show=1"
     },
     {
@@ -1243,6 +1243,7 @@
     "DHXCI": "3e0f98",
     "DHXCJ": "3e0f99",
     "DHXCK": "3e0f9a",
+    "DHXFA": "3e0fde",
     "DHXFB": "3e0fdf",
     "DHXFC": "3e0fe0",
     "DHXFE": "3e0fe2",
@@ -1251,7 +1252,6 @@
     "DHXFH": "3e0fe5",
     "DHXFI": "3e0fe6",
     "DHXFJ": "3e0fe7",
-    "DHXFK": "3e0fe8",
     "DHXFL": "3e0fe9",
     "DHXFM": "3e0fea",
     "DHXFP": "3e0fed",
@@ -1575,7 +1575,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-20",
+      "sightingDate": "2026-12-22",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -2623,18 +2623,18 @@
       "id": 66,
       "category": "ITH",
       "callsign": "Christoph Niedersachsen",
-      "registration": "D-HXFK",
-      "regKey": "DHXFK",
+      "registration": "D-HXFA",
+      "regKey": "DHXFA",
       "location": "Hannover",
       "base": "Flughafen Hannover-Langenhagen Intl. ( EDDV )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-05",
+      "sightingDate": "2026-12-21",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=66&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0fe8",
+      "icao": "3e0fde",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0fe8"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0fde"
     },
     {
       "id": 67,
@@ -2859,9 +2859,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-21T17:02:51.505Z",
-    "lastStationsCompleteSync": "2026-12-21T17:02:51.505Z",
-    "lastAircraftSync": "2026-12-22T08:30:54.427Z",
+    "lastStationsSync": "2026-12-22T09:02:51.691Z",
+    "lastStationsCompleteSync": "2026-12-22T09:02:51.691Z",
+    "lastAircraftSync": "2026-12-22T09:02:52.532Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
