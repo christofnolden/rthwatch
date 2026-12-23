@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T09:02:51.984Z",
+  "generatedAt": "2026-12-23T13:02:51.686Z",
   "sourceStations": [
     {
       "id": 1,
@@ -142,7 +142,7 @@
       "base": "Schwarzwald-Baar-Klinikum Villingen-Schwenningen",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-05",
+      "sightingDate": "2026-12-23",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=11&show=1"
     },
     {
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-22",
+      "sightingDate": "2026-12-23",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -1541,7 +1541,7 @@
       "base": "Schwarzwald-Baar-Klinikum Villingen-Schwenningen",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-05",
+      "sightingDate": "2026-12-23",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=11&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0fea",
@@ -1575,7 +1575,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-22",
+      "sightingDate": "2026-12-23",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -2859,8 +2859,8 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-23T09:02:51.977Z",
-    "lastStationsCompleteSync": "2026-12-23T09:02:51.977Z",
+    "lastStationsSync": "2026-12-23T13:02:51.677Z",
+    "lastStationsCompleteSync": "2026-12-23T13:02:51.677Z",
     "lastAircraftSync": "2026-12-23T08:30:54.153Z",
     "lastStationsError": "",
     "lastAircraftError": "",
