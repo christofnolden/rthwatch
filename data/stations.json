@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T09:02:49.421Z",
+  "generatedAt": "2026-12-24T13:02:50.205Z",
   "sourceStations": [
     {
       "id": 1,
@@ -155,7 +155,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-19",
+      "sightingDate": "2026-12-24",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1"
     },
     {
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-23",
+      "sightingDate": "2026-12-24",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -695,13 +695,13 @@
       "id": 54,
       "category": "Dual-Use",
       "callsign": "Christoph 62",
-      "registration": "D-HILF",
-      "regKey": "DHILF",
+      "registration": "D-HXFO",
+      "regKey": "DHXFO",
       "location": "Bautzen",
       "base": "LRZ Bautzen am dortigen Flugplatz ( EDAB )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-21",
+      "sightingDate": "2026-12-24",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=54&show=1"
     },
     {
@@ -851,13 +851,13 @@
       "id": 66,
       "category": "ITH",
       "callsign": "Christoph Niedersachsen",
-      "registration": "D-HXFA",
-      "regKey": "DHXFA",
+      "registration": "D-HXFK",
+      "regKey": "DHXFK",
       "location": "Hannover",
       "base": "Flughafen Hannover-Langenhagen Intl. ( EDDV )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-21",
+      "sightingDate": "2026-12-24",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=66&show=1"
     },
     {
@@ -1211,7 +1211,6 @@
     "DHGYN": "3de4f5",
     "DHHBG": "3de53c",
     "DHHTS": "3de71c",
-    "DHILF": "3de8e3",
     "DHJLA": "3deb82",
     "DHJLB": "3deb83",
     "DHKGD": "3deda7",
@@ -1242,7 +1241,6 @@
     "DHXCI": "3e0f98",
     "DHXCJ": "3e0f99",
     "DHXCK": "3e0f9a",
-    "DHXFA": "3e0fde",
     "DHXFB": "3e0fdf",
     "DHXFC": "3e0fe0",
     "DHXFE": "3e0fe2",
@@ -1251,8 +1249,10 @@
     "DHXFH": "3e0fe5",
     "DHXFI": "3e0fe6",
     "DHXFJ": "3e0fe7",
+    "DHXFK": "3e0fe8",
     "DHXFL": "3e0fe9",
     "DHXFM": "3e0fea",
+    "DHXFO": "3e0fec",
     "DHXFP": "3e0fed",
     "DHXFQ": "3e0fee",
     "DHXFR": "3e0fef",
@@ -1558,7 +1558,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-19",
+      "sightingDate": "2026-12-24",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167e",
@@ -1575,7 +1575,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-23",
+      "sightingDate": "2026-12-24",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -2232,18 +2232,18 @@
       "id": 54,
       "category": "Dual-Use",
       "callsign": "Christoph 62",
-      "registration": "D-HILF",
-      "regKey": "DHILF",
+      "registration": "D-HXFO",
+      "regKey": "DHXFO",
       "location": "Bautzen",
       "base": "LRZ Bautzen am dortigen Flugplatz ( EDAB )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-11-21",
+      "sightingDate": "2026-12-24",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=54&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3de8e3",
+      "icao": "3e0fec",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3de8e3"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0fec"
     },
     {
       "id": 63,
@@ -2623,18 +2623,18 @@
       "id": 66,
       "category": "ITH",
       "callsign": "Christoph Niedersachsen",
-      "registration": "D-HXFA",
-      "regKey": "DHXFA",
+      "registration": "D-HXFK",
+      "regKey": "DHXFK",
       "location": "Hannover",
       "base": "Flughafen Hannover-Langenhagen Intl. ( EDDV )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-21",
+      "sightingDate": "2026-12-24",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=66&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0fde",
+      "icao": "3e0fe8",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0fde"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0fe8"
     },
     {
       "id": 67,
@@ -2859,9 +2859,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-24T09:02:49.414Z",
-    "lastStationsCompleteSync": "2026-12-24T09:02:49.414Z",
-    "lastAircraftSync": "2026-12-24T08:30:52.715Z",
+    "lastStationsSync": "2026-12-24T13:02:49.186Z",
+    "lastStationsCompleteSync": "2026-12-24T13:02:49.186Z",
+    "lastAircraftSync": "2026-12-24T13:02:50.198Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
