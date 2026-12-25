@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T09:02:49.676Z",
+  "generatedAt": "2026-12-25T13:02:50.941Z",
   "sourceStations": [
     {
       "id": 1,
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-24",
+      "sightingDate": "2026-12-25",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -311,7 +311,7 @@
       "base": "Luftrettungszentrum Rheine",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-12-14",
+      "sightingDate": "2026-12-25",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=24&show=1"
     },
     {
@@ -727,7 +727,7 @@
       "base": "Johannes-Gutenberg- Universitätsklinikum Mainz",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-22",
+      "sightingDate": "2026-12-25",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=56&show=1"
     },
     {
@@ -1065,7 +1065,7 @@
       "base": "Flugplatz Reichelsheim (Wetterau) ( EDFB )",
       "operator": "Johanniter Luftrettung",
       "helicopterType": "Airbus Helicopters EC 155 im Wechsel mit / alternativ auch: Aérospatiale/ Sud Aviation SA 365",
-      "sightingDate": "2026-12-16",
+      "sightingDate": "2026-12-25",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=122&show=1"
     },
     {
@@ -1575,7 +1575,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-24",
+      "sightingDate": "2026-12-25",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -2357,7 +2357,7 @@
       "base": "Johannes-Gutenberg- Universitätsklinikum Mainz",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-22",
+      "sightingDate": "2026-12-25",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=56&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1215",
@@ -2476,7 +2476,7 @@
       "base": "Luftrettungszentrum Rheine",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-12-14",
+      "sightingDate": "2026-12-25",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=24&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0f9a",
@@ -2578,7 +2578,7 @@
       "base": "Flugplatz Reichelsheim (Wetterau) ( EDFB )",
       "operator": "Johanniter Luftrettung",
       "helicopterType": "Airbus Helicopters EC 155 im Wechsel mit / alternativ auch: Aérospatiale/ Sud Aviation SA 365",
-      "sightingDate": "2026-12-16",
+      "sightingDate": "2026-12-25",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=122&show=1",
       "assignmentSource": "rth.info",
       "icao": "3de0f8",
@@ -2859,8 +2859,8 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-25T09:02:49.669Z",
-    "lastStationsCompleteSync": "2026-12-25T09:02:49.669Z",
+    "lastStationsSync": "2026-12-25T13:02:50.934Z",
+    "lastStationsCompleteSync": "2026-12-25T13:02:50.934Z",
     "lastAircraftSync": "2026-12-25T08:30:54.415Z",
     "lastStationsError": "",
     "lastAircraftError": "",
