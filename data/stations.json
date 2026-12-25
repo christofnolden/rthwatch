@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T13:02:50.941Z",
+  "generatedAt": "2026-12-25T17:02:50.328Z",
   "sourceStations": [
     {
       "id": 1,
@@ -2859,8 +2859,8 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-25T13:02:50.934Z",
-    "lastStationsCompleteSync": "2026-12-25T13:02:50.934Z",
+    "lastStationsSync": "2026-12-25T17:02:50.321Z",
+    "lastStationsCompleteSync": "2026-12-25T17:02:50.321Z",
     "lastAircraftSync": "2026-12-25T08:30:54.415Z",
     "lastStationsError": "",
     "lastAircraftError": "",
