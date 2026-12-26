@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T09:02:49.467Z",
+  "generatedAt": "2026-12-26T13:02:49.772Z",
   "sourceStations": [
     {
       "id": 1,
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-25",
+      "sightingDate": "2026-12-26",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -1195,7 +1195,7 @@
       "base": "Flughafen Lahr",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-12",
+      "sightingDate": "2026-12-26",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=212&show=1"
     }
   ],
@@ -1575,7 +1575,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-25",
+      "sightingDate": "2026-12-26",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -2663,7 +2663,7 @@
       "base": "Flughafen Lahr",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-12",
+      "sightingDate": "2026-12-26",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=212&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0fee",
@@ -2859,8 +2859,8 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-26T09:02:49.458Z",
-    "lastStationsCompleteSync": "2026-12-26T09:02:49.458Z",
+    "lastStationsSync": "2026-12-26T13:02:49.765Z",
+    "lastStationsCompleteSync": "2026-12-26T13:02:49.765Z",
     "lastAircraftSync": "2026-12-26T08:30:55.045Z",
     "lastStationsError": "",
     "lastAircraftError": "",
