@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T13:30:51.159Z",
+  "generatedAt": "2026-12-27T15:32:52.109Z",
   "sourceStations": [
     {
       "id": 1,
@@ -2859,22 +2859,22 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-27T09:02:51.450Z",
-    "lastStationsCompleteSync": "2026-12-27T09:02:51.450Z",
+    "lastStationsSync": "2026-12-27T15:32:52.106Z",
+    "lastStationsCompleteSync": "2026-12-27T15:32:52.106Z",
     "lastAircraftSync": "2026-12-27T09:02:52.306Z",
-    "lastStationsError": "2026-12-27T13:30:51.156Z — Suspicious overview: 0 entries, previous 92",
+    "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
-      "found": 0,
-      "updated": 0,
-      "errors": 92,
+      "found": 92,
+      "updated": 92,
+      "errors": 0,
       "failedIds": []
     },
     "reconcile": {
       "stations": {
         "slot": "2026-12-27T13:00:00.000Z",
-        "attempts": 1,
-        "lastAttempt": "2026-12-27T13:30:51.161Z"
+        "attempts": 2,
+        "lastAttempt": "2026-12-27T15:32:52.111Z"
       }
     },
     "timezone": "Europe/Berlin",
