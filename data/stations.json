@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T08:30:53.715Z",
+  "generatedAt": "2026-12-27T09:02:52.313Z",
   "sourceStations": [
     {
       "id": 1,
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-26",
+      "sightingDate": "2026-12-27",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -721,13 +721,13 @@
       "id": 56,
       "category": "Dual-Use",
       "callsign": "Christoph 77",
-      "registration": "D-HYAV",
-      "regKey": "DHYAV",
+      "registration": "D-HYAF",
+      "regKey": "DHYAF",
       "location": "Mainz",
       "base": "Johannes-Gutenberg- Universitätsklinikum Mainz",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-25",
+      "sightingDate": "2026-12-27",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=56&show=1"
     },
     {
@@ -1262,6 +1262,7 @@
     "DHXFW": "3e0ff4",
     "DHXFX": "3e0ff5",
     "DHYAE": "3e1204",
+    "DHYAF": "3e1205",
     "DHYAG": "3e1206",
     "DHYAH": "3e1207",
     "DHYAK": "3e120a",
@@ -1271,7 +1272,6 @@
     "DHYAR": "3e1211",
     "DHYAS": "3e1212",
     "DHYAT": "3e1213",
-    "DHYAV": "3e1215",
     "DHYAW": "3e1216",
     "DHYAX": "3e1217",
     "DHZSB": "3e1679",
@@ -1575,7 +1575,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-26",
+      "sightingDate": "2026-12-27",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -2351,18 +2351,18 @@
       "id": 56,
       "category": "Dual-Use",
       "callsign": "Christoph 77",
-      "registration": "D-HYAV",
-      "regKey": "DHYAV",
+      "registration": "D-HYAF",
+      "regKey": "DHYAF",
       "location": "Mainz",
       "base": "Johannes-Gutenberg- Universitätsklinikum Mainz",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-25",
+      "sightingDate": "2026-12-27",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=56&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e1215",
+      "icao": "3e1205",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1215"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e1205"
     },
     {
       "id": 121,
@@ -2859,9 +2859,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-26T17:02:50.078Z",
-    "lastStationsCompleteSync": "2026-12-26T17:02:50.078Z",
-    "lastAircraftSync": "2026-12-27T08:30:53.707Z",
+    "lastStationsSync": "2026-12-27T09:02:51.450Z",
+    "lastStationsCompleteSync": "2026-12-27T09:02:51.450Z",
+    "lastAircraftSync": "2026-12-27T09:02:52.306Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
