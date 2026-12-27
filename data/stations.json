@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T09:02:52.313Z",
+  "generatedAt": "2026-12-27T13:00:51.202Z",
   "sourceStations": [
     {
       "id": 1,
@@ -2862,12 +2862,12 @@
     "lastStationsSync": "2026-12-27T09:02:51.450Z",
     "lastStationsCompleteSync": "2026-12-27T09:02:51.450Z",
     "lastAircraftSync": "2026-12-27T09:02:52.306Z",
-    "lastStationsError": "",
+    "lastStationsError": "2026-12-27T13:00:51.194Z — Suspicious overview: 0 entries, previous 92",
     "lastAircraftError": "",
     "lastResult": {
-      "found": 92,
-      "updated": 92,
-      "errors": 0,
+      "found": 0,
+      "updated": 0,
+      "errors": 92,
       "failedIds": []
     },
     "reconcile": {
