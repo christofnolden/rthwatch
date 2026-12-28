@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T09:02:51.221Z",
+  "generatedAt": "2026-12-28T13:02:50.403Z",
   "sourceStations": [
     {
       "id": 1,
@@ -155,7 +155,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-24",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1"
     },
     {
@@ -545,7 +545,7 @@
       "base": "Kliniken der Georg-August- Universität",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-11-22",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=42&show=1"
     },
     {
@@ -1558,7 +1558,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-24",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167e",
@@ -2068,7 +2068,7 @@
       "base": "Kliniken der Georg-August- Universität",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H135",
-      "sightingDate": "2026-11-22",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=42&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0178",
@@ -2859,8 +2859,8 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-28T09:02:50.222Z",
-    "lastStationsCompleteSync": "2026-12-28T09:02:50.222Z",
+    "lastStationsSync": "2026-12-28T13:02:50.395Z",
+    "lastStationsCompleteSync": "2026-12-28T13:02:50.395Z",
     "lastAircraftSync": "2026-12-28T09:02:51.214Z",
     "lastStationsError": "",
     "lastAircraftError": "",
