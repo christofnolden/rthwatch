@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T08:30:53.510Z",
+  "generatedAt": "2026-12-28T09:02:51.221Z",
   "sourceStations": [
     {
       "id": 1,
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-27",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -1072,13 +1072,13 @@
       "id": 143,
       "category": "RTH",
       "callsign": "Christoph 40",
-      "registration": "D-HXCB",
-      "regKey": "DHXCB",
+      "registration": "D-HXCH",
+      "regKey": "DHXCH",
       "location": "Augsburg",
       "base": "Luftrettungszentrum am Klinikum Augsburg",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-15",
+      "sightingDate": "2026-12-26",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=143&show=1"
     },
     {
@@ -1233,11 +1233,11 @@
     "DHXAC": "3e0f5e",
     "DHXAD": "3e0f5f",
     "DHXCA": "3e0f90",
-    "DHXCB": "3e0f91",
     "DHXCD": "3e0f93",
     "DHXCE": "3e0f94",
     "DHXCF": "3e0f95",
     "DHXCG": "3e0f96",
+    "DHXCH": "3e0f97",
     "DHXCI": "3e0f98",
     "DHXCJ": "3e0f99",
     "DHXCK": "3e0f9a",
@@ -1575,7 +1575,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-27",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -1994,18 +1994,18 @@
       "id": 143,
       "category": "RTH",
       "callsign": "Christoph 40",
-      "registration": "D-HXCB",
-      "regKey": "DHXCB",
+      "registration": "D-HXCH",
+      "regKey": "DHXCH",
       "location": "Augsburg",
       "base": "Luftrettungszentrum am Klinikum Augsburg",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-15",
+      "sightingDate": "2026-12-26",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=143&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0f91",
+      "icao": "3e0f97",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0f91"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0f97"
     },
     {
       "id": 39,
@@ -2859,9 +2859,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-27T17:02:52.028Z",
-    "lastStationsCompleteSync": "2026-12-27T17:02:52.028Z",
-    "lastAircraftSync": "2026-12-28T08:30:53.503Z",
+    "lastStationsSync": "2026-12-28T09:02:50.222Z",
+    "lastStationsCompleteSync": "2026-12-28T09:02:50.222Z",
+    "lastAircraftSync": "2026-12-28T09:02:51.214Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
