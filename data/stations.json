@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T13:02:50.403Z",
+  "generatedAt": "2026-12-28T17:02:50.947Z",
   "sourceStations": [
     {
       "id": 1,
@@ -51,7 +51,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-22",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1"
     },
     {
@@ -90,7 +90,7 @@
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-23",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1"
     },
     {
@@ -376,7 +376,7 @@
       "base": "Bundeswehrkrankenhaus Hamburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=29&show=1"
     },
     {
@@ -935,7 +935,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-20",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1"
     },
     {
@@ -1156,7 +1156,7 @@
       "base": "Luftrettungszentrum",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-22",
+      "sightingDate": "2026-12-27",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=190&show=1"
     },
     {
@@ -1422,7 +1422,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-22",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167c",
@@ -1473,7 +1473,7 @@
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-23",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1684",
@@ -1813,7 +1813,7 @@
       "base": "Bundeswehrkrankenhaus Hamburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-17",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=29&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1679",
@@ -2306,7 +2306,7 @@
       "base": "Luftrettungszentrum",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-22",
+      "sightingDate": "2026-12-27",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=190&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1210",
@@ -2782,7 +2782,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-20",
+      "sightingDate": "2026-12-28",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1211",
@@ -2859,8 +2859,8 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-28T13:02:50.395Z",
-    "lastStationsCompleteSync": "2026-12-28T13:02:50.395Z",
+    "lastStationsSync": "2026-12-28T17:02:50.940Z",
+    "lastStationsCompleteSync": "2026-12-28T17:02:50.940Z",
     "lastAircraftSync": "2026-12-28T09:02:51.214Z",
     "lastStationsError": "",
     "lastAircraftError": "",
