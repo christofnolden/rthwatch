@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T08:30:53.412Z",
+  "generatedAt": "2026-12-29T09:02:51.603Z",
   "sourceStations": [
     {
       "id": 1,
@@ -168,7 +168,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-28",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1"
     },
     {
@@ -877,13 +877,13 @@
       "id": 68,
       "category": "Dual-Use",
       "callsign": "Christoph Regensburg",
-      "registration": "D-HXFH",
-      "regKey": "DHXFH",
+      "registration": "D-HXFN",
+      "regKey": "DHXFN",
       "location": "Regensburg",
       "base": "Universitätsklinikum",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-01",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=68&show=1"
     },
     {
@@ -1246,12 +1246,12 @@
     "DHXFE": "3e0fe2",
     "DHXFF": "3e0fe3",
     "DHXFG": "3e0fe4",
-    "DHXFH": "3e0fe5",
     "DHXFI": "3e0fe6",
     "DHXFJ": "3e0fe7",
     "DHXFK": "3e0fe8",
     "DHXFL": "3e0fe9",
     "DHXFM": "3e0fea",
+    "DHXFN": "3e0feb",
     "DHXFO": "3e0fec",
     "DHXFP": "3e0fed",
     "DHXFQ": "3e0fee",
@@ -1575,7 +1575,7 @@
       "base": "Luftrettungszentrum Bielefeld",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-28",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=13&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e0a3c",
@@ -2674,18 +2674,18 @@
       "id": 68,
       "category": "Dual-Use",
       "callsign": "Christoph Regensburg",
-      "registration": "D-HXFH",
-      "regKey": "DHXFH",
+      "registration": "D-HXFN",
+      "regKey": "DHXFN",
       "location": "Regensburg",
       "base": "Universitätsklinikum",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-01",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=68&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0fe5",
+      "icao": "3e0feb",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0fe5"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0feb"
     },
     {
       "id": 69,
@@ -2859,9 +2859,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-28T17:02:50.940Z",
-    "lastStationsCompleteSync": "2026-12-28T17:02:50.940Z",
-    "lastAircraftSync": "2026-12-29T08:30:53.405Z",
+    "lastStationsSync": "2026-12-29T09:02:50.520Z",
+    "lastStationsCompleteSync": "2026-12-29T09:02:50.520Z",
+    "lastAircraftSync": "2026-12-29T09:02:51.596Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
