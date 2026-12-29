@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T17:00:50.909Z",
+  "generatedAt": "2026-12-29T17:32:51.326Z",
   "sourceStations": [
     {
       "id": 1,
@@ -38,7 +38,7 @@
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-16",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1"
     },
     {
@@ -116,7 +116,7 @@
       "base": "Berufsgenossenschaftl. Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-23",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=9&show=1"
     },
     {
@@ -337,7 +337,7 @@
       "base": "Nordwest-Krankenhaus Sanderbusch",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-22",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=26&show=1"
     },
     {
@@ -454,7 +454,7 @@
       "base": "Luftrettungszentrum Brandenburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-22",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=35&show=1"
     },
     {
@@ -935,7 +935,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-28",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1"
     },
     {
@@ -1405,7 +1405,7 @@
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-16",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167d",
@@ -1507,7 +1507,7 @@
       "base": "Berufsgenossenschaftl. Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-23",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=9&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1685",
@@ -1762,7 +1762,7 @@
       "base": "Nordwest-Krankenhaus Sanderbusch",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-10-22",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=26&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1217",
@@ -1915,7 +1915,7 @@
       "base": "Luftrettungszentrum Brandenburg",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-22",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=35&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1680",
@@ -2782,7 +2782,7 @@
       "base": "Flughafen Münster-Osnabrück ( EDDG )",
       "operator": "ADAC Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-28",
+      "sightingDate": "2026-12-29",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=72&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1211",
@@ -2859,22 +2859,22 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-29T13:02:50.435Z",
-    "lastStationsCompleteSync": "2026-12-29T13:02:50.435Z",
+    "lastStationsSync": "2026-12-29T17:32:51.323Z",
+    "lastStationsCompleteSync": "2026-12-29T17:32:51.323Z",
     "lastAircraftSync": "2026-12-29T09:02:51.596Z",
-    "lastStationsError": "2026-12-29T17:00:50.901Z — Suspicious overview: 0 entries, previous 92",
+    "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
-      "found": 0,
-      "updated": 0,
-      "errors": 92,
+      "found": 92,
+      "updated": 92,
+      "errors": 0,
       "failedIds": []
     },
     "reconcile": {
       "stations": {
-        "slot": "2026-12-27T13:00:00.000Z",
-        "attempts": 2,
-        "lastAttempt": "2026-12-27T15:32:52.111Z"
+        "slot": "2026-12-29T17:00:00.000Z",
+        "attempts": 1,
+        "lastAttempt": "2026-12-29T17:32:51.328Z"
       }
     },
     "timezone": "Europe/Berlin",
