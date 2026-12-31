@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T13:02:52.403Z",
+  "generatedAt": "2026-12-31T17:02:53.145Z",
   "sourceStations": [
     {
       "id": 1,
@@ -942,13 +942,13 @@
       "id": 73,
       "category": "ITH",
       "callsign": "Christoph Dortmund",
-      "registration": "D-HXFC",
-      "regKey": "DHXFC",
+      "registration": "D-HXFO",
+      "regKey": "DHXFO",
       "location": "Dortmund",
       "base": "Flughafen Dortmund-Wickede ( EDLW )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-19",
+      "sightingDate": "2026-12-31",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=73&show=1"
     },
     {
@@ -1244,7 +1244,6 @@
     "DHXCJ": "3e0f99",
     "DHXCK": "3e0f9a",
     "DHXFB": "3e0fdf",
-    "DHXFC": "3e0fe0",
     "DHXFD": "3e0fe1",
     "DHXFE": "3e0fe2",
     "DHXFF": "3e0fe3",
@@ -1253,6 +1252,7 @@
     "DHXFK": "3e0fe8",
     "DHXFL": "3e0fe9",
     "DHXFN": "3e0feb",
+    "DHXFO": "3e0fec",
     "DHXFP": "3e0fed",
     "DHXFQ": "3e0fee",
     "DHXFR": "3e0fef",
@@ -2436,18 +2436,18 @@
       "id": 73,
       "category": "ITH",
       "callsign": "Christoph Dortmund",
-      "registration": "D-HXFC",
-      "regKey": "DHXFC",
+      "registration": "D-HXFO",
+      "regKey": "DHXFO",
       "location": "Dortmund",
       "base": "Flughafen Dortmund-Wickede ( EDLW )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-19",
+      "sightingDate": "2026-12-31",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=73&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0fe0",
+      "icao": "3e0fec",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0fe0"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0fec"
     },
     {
       "id": 21,
@@ -2859,9 +2859,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-31T13:02:51.493Z",
-    "lastStationsCompleteSync": "2026-12-31T13:02:51.493Z",
-    "lastAircraftSync": "2026-12-31T13:02:52.396Z",
+    "lastStationsSync": "2026-12-31T17:02:52.047Z",
+    "lastStationsCompleteSync": "2026-12-31T17:02:52.047Z",
+    "lastAircraftSync": "2026-12-31T17:02:53.138Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
