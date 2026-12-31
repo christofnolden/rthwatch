@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T09:02:51.657Z",
+  "generatedAt": "2026-12-31T13:02:52.403Z",
   "sourceStations": [
     {
       "id": 1,
@@ -695,13 +695,13 @@
       "id": 54,
       "category": "Dual-Use",
       "callsign": "Christoph 62",
-      "registration": "D-HXFO",
-      "regKey": "DHXFO",
+      "registration": "D-HILF",
+      "regKey": "DHILF",
       "location": "Bautzen",
       "base": "LRZ Bautzen am dortigen Flugplatz ( EDAB )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-24",
+      "sightingDate": "2026-12-31",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=54&show=1"
     },
     {
@@ -1212,6 +1212,7 @@
     "DHGYN": "3de4f5",
     "DHHBG": "3de53c",
     "DHHTS": "3de71c",
+    "DHILF": "3de8e3",
     "DHJLA": "3deb82",
     "DHJLB": "3deb83",
     "DHKGD": "3deda7",
@@ -1252,7 +1253,6 @@
     "DHXFK": "3e0fe8",
     "DHXFL": "3e0fe9",
     "DHXFN": "3e0feb",
-    "DHXFO": "3e0fec",
     "DHXFP": "3e0fed",
     "DHXFQ": "3e0fee",
     "DHXFR": "3e0fef",
@@ -2232,18 +2232,18 @@
       "id": 54,
       "category": "Dual-Use",
       "callsign": "Christoph 62",
-      "registration": "D-HXFO",
-      "regKey": "DHXFO",
+      "registration": "D-HILF",
+      "regKey": "DHILF",
       "location": "Bautzen",
       "base": "LRZ Bautzen am dortigen Flugplatz ( EDAB )",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-24",
+      "sightingDate": "2026-12-31",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=54&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0fec",
+      "icao": "3de8e3",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0fec"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3de8e3"
     },
     {
       "id": 63,
@@ -2859,9 +2859,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2026-12-31T09:02:51.649Z",
-    "lastStationsCompleteSync": "2026-12-31T09:02:51.649Z",
-    "lastAircraftSync": "2026-12-31T08:30:54.594Z",
+    "lastStationsSync": "2026-12-31T13:02:51.493Z",
+    "lastStationsCompleteSync": "2026-12-31T13:02:51.493Z",
+    "lastAircraftSync": "2026-12-31T13:02:52.396Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
