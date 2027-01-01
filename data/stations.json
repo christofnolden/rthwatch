@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T09:02:52.954Z",
+  "generatedAt": "2027-01-01T13:02:52.438Z",
   "sourceStations": [
     {
       "id": 1,
@@ -25,7 +25,7 @@
       "base": "Berufsgenossenschaftliche Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-24",
+      "sightingDate": "2027-01-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=2&show=1"
     },
     {
@@ -38,7 +38,7 @@
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-29",
+      "sightingDate": "2027-01-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1"
     },
     {
@@ -51,7 +51,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-28",
+      "sightingDate": "2027-01-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1"
     },
     {
@@ -90,7 +90,7 @@
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-28",
+      "sightingDate": "2027-01-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1"
     },
     {
@@ -877,13 +877,13 @@
       "id": 68,
       "category": "Dual-Use",
       "callsign": "Christoph Regensburg",
-      "registration": "D-HXFN",
-      "regKey": "DHXFN",
+      "registration": "D-HXFH",
+      "regKey": "DHXFH",
       "location": "Regensburg",
       "base": "Universitätsklinikum",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-29",
+      "sightingDate": "2027-01-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=68&show=1"
     },
     {
@@ -1247,11 +1247,11 @@
     "DHXFD": "3e0fe1",
     "DHXFE": "3e0fe2",
     "DHXFF": "3e0fe3",
+    "DHXFH": "3e0fe5",
     "DHXFI": "3e0fe6",
     "DHXFJ": "3e0fe7",
     "DHXFK": "3e0fe8",
     "DHXFL": "3e0fe9",
-    "DHXFN": "3e0feb",
     "DHXFO": "3e0fec",
     "DHXFP": "3e0fed",
     "DHXFQ": "3e0fee",
@@ -1388,7 +1388,7 @@
       "base": "Berufsgenossenschaftliche Unfallklinik",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-24",
+      "sightingDate": "2027-01-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=2&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167a",
@@ -1405,7 +1405,7 @@
       "base": "Konrad-Adenauer-Flughafen Köln-Bonn Intl. ( EDDK )",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-29",
+      "sightingDate": "2027-01-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=3&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167d",
@@ -1422,7 +1422,7 @@
       "base": "Medizinische Hochschule Hannover",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-28",
+      "sightingDate": "2027-01-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=4&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167c",
@@ -1473,7 +1473,7 @@
       "base": "Helios Kliniken Kassel",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2026-12-28",
+      "sightingDate": "2027-01-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=7&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e1684",
@@ -2674,18 +2674,18 @@
       "id": 68,
       "category": "Dual-Use",
       "callsign": "Christoph Regensburg",
-      "registration": "D-HXFN",
-      "regKey": "DHXFN",
+      "registration": "D-HXFH",
+      "regKey": "DHXFH",
       "location": "Regensburg",
       "base": "Universitätsklinikum",
       "operator": "DRF Luftrettung",
       "helicopterType": "Airbus Helicopters H145 (ehem. Eurocopter EC 145 T2)",
-      "sightingDate": "2026-12-29",
+      "sightingDate": "2027-01-01",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=68&show=1",
       "assignmentSource": "rth.info",
-      "icao": "3e0feb",
+      "icao": "3e0fe5",
       "mappingSource": "tar1090",
-      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0feb"
+      "adsbUrl": "https://globe.adsbexchange.com/?icao=3e0fe5"
     },
     {
       "id": 69,
@@ -2859,9 +2859,9 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2027-01-01T09:02:52.946Z",
-    "lastStationsCompleteSync": "2027-01-01T09:02:52.946Z",
-    "lastAircraftSync": "2027-01-01T08:30:54.359Z",
+    "lastStationsSync": "2027-01-01T13:02:51.536Z",
+    "lastStationsCompleteSync": "2027-01-01T13:02:51.536Z",
+    "lastAircraftSync": "2027-01-01T13:02:52.431Z",
     "lastStationsError": "",
     "lastAircraftError": "",
     "lastResult": {
