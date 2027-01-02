@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T13:02:52.043Z",
+  "generatedAt": "2027-01-02T17:02:51.779Z",
   "sourceStations": [
     {
       "id": 1,
@@ -155,7 +155,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2027-01-01",
+      "sightingDate": "2027-01-02",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1"
     },
     {
@@ -1558,7 +1558,7 @@
       "base": "Luftrettungszentrum Ahrensbök-Siblin",
       "operator": "Bundesministerium des Innern",
       "helicopterType": "Airbus Helicopters EC 135",
-      "sightingDate": "2027-01-01",
+      "sightingDate": "2027-01-02",
       "rthUrl": "https://www.rth.info/stationen.db/station.php?id=12&show=1",
       "assignmentSource": "rth.info",
       "icao": "3e167e",
@@ -2859,8 +2859,8 @@
     }
   ],
   "status": {
-    "lastStationsSync": "2027-01-02T13:02:52.035Z",
-    "lastStationsCompleteSync": "2027-01-02T13:02:52.035Z",
+    "lastStationsSync": "2027-01-02T17:02:51.772Z",
+    "lastStationsCompleteSync": "2027-01-02T17:02:51.772Z",
     "lastAircraftSync": "2027-01-02T08:30:54.349Z",
     "lastStationsError": "",
     "lastAircraftError": "",
